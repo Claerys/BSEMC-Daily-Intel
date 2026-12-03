@@ -1,0 +1,19 @@
+# Copy to data/private/watchlists.yaml (gitignored) and edit. Securities are (mic, code).
+# Weights are optional; positions and weights are never committed (club rule).
+watchlists:
+  - slug: flagship-one
+    name: "BSEMC Flagship ONE"
+    preferences: {allocation: {holdings: 0.7, macro: 0.2, opportunities: 0.1}, max_items: 15}
+    items:
+      - {mic: ARCX, code: EPU}
+      - {mic: XSTC, code: HVN}
+      - {mic: XJSE, code: EXX}
+      - {mic: XTAI, code: "2330"}
+      - {mic: XKRX, code: "005930"}
+      - {mic: XBOM, code: "500124"}
+      - {mic: XASX, code: BHP}
+      - {mic: ARCX, code: EEM, role: benchmark}
+    # macro scope: the countries/themes whose macro news counts even without an exposure path
+    macro_scope: [peru, vietnam, south-africa, taiwan, south-korea, india, australia, china, united-states, fed, brazil, mexico, indonesia, thailand, chile, colombia]
+recipients:
+  - {email: you@example.org, name: You, watchlist: flagship-one, cadence: daily, send_time: "07:30", timezone: Europe/Rome}

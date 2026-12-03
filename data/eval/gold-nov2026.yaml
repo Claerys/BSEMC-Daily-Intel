@@ -1,0 +1,40 @@
+# Provisional gold set: known material events for the replay windows, compiled by Claude on
+# 2026-11-29 from SEC EDGAR filings and an independent SearXNG news sweep (queries different from
+# the pipeline's Google News queries). Dates come from the source URLs or filings.
+# labelled_by: claude-provisional -> the club must review materiality before any tuning (ADR-0009).
+# match_terms: a list of alternatives; each alternative is a list of terms that must all appear
+# in one headline of the event (word-prefix match, case-insensitive).
+windows:
+  A: {start: "2026-11-10T00:00:00+00:00", end: "2026-11-12T00:00:00+00:00"}
+  B: {start: "2026-11-12T00:00:00+00:00", end: "2026-11-14T00:00:00+00:00"}
+  C: {start: "2026-11-24T00:00:00+00:00", end: "2026-11-27T00:00:00+00:00"}
+events:
+  - {key: A-tsmc-oct-revenue, occurred_at: "2026-11-10T06:00:00+00:00", materiality: high, entity_slugs: [tsmc],
+     description: "TSMC October 2026 revenue report (sales reportedly up 59.7% year on year)",
+     primary_url: "pr.tsmc.com/english/news/3349", match_terms: [[tsmc, october, revenue], [tsmc, october, sales]]}
+  - {key: A-tsmc-board, occurred_at: "2026-11-10T08:00:00+00:00", materiality: medium, entity_slugs: [tsmc],
+     description: "TSMC board meeting resolutions (capital appropriations, dividend)",
+     primary_url: "pr.tsmc.com/english/news/3352", match_terms: [[tsmc, board]]}
+  - {key: A-tsmc-anthropic-openai, occurred_at: "2026-11-10T09:00:00+00:00", materiality: high, entity_slugs: [tsmc],
+     description: "TSMC to invest up to $1 billion in Anthropic and OpenAI (Reuters)", match_terms: [[tsmc, anthropic], [tsmc, openai]]}
+  - {key: A-ms-samsung-targets, occurred_at: "2026-11-10T03:00:00+00:00", materiality: medium, entity_slugs: [samsung-electronics],
+     description: "Morgan Stanley cuts Samsung and SK hynix price targets on 2028 memory outlook", match_terms: [[morgan stanley, samsung]]}
+  - {key: A-bhp-cfo, occurred_at: "2026-11-11T22:00:00+00:00", materiality: high, entity_slugs: [bhp],
+     description: "BHP appoints Adrian Wood as CFO; Vandita Pant to step down (BHP release, 6-K)",
+     match_terms: [[bhp, cfo], [bhp, chief financial officer], [adrian wood]]}
+  - {key: B-bhp-iron-ore-overhaul, occurred_at: "2026-11-12T05:00:00+00:00", materiality: high, entity_slugs: [bhp],
+     description: "BHP plans overhaul of Australian iron ore business to cut costs (Bloomberg)", match_terms: [[bhp, overhaul], [bhp, iron ore, cost]]}
+  - {key: B-samsung-modine, occurred_at: "2026-11-12T12:00:00+00:00", materiality: high, entity_slugs: [samsung-electronics],
+     description: "Samsung in talks to acquire data-centre cooling firm Modine (Bloomberg)", match_terms: [[samsung, modine]]}
+  - {key: B-samsung-hbm-packaging, occurred_at: "2026-11-12T02:00:00+00:00", materiality: medium, entity_slugs: [samsung-electronics],
+     description: "Samsung breaks ground on HBM packaging facility; President Lee says it will spur growth",
+     match_terms: [[samsung, packaging], [samsung, onyang], [samsung, hbm]]}
+  - {key: B-tsmc-employee-data, occurred_at: "2026-11-12T10:00:00+00:00", materiality: medium, entity_slugs: [tsmc],
+     description: "TSMC statement on unauthorised publication of employee personal data (6-K)",
+     match_terms: [[tsmc, employee], [tsmc, leak], [tsmc, personal data]]}
+  - {key: C-bok-hike, occurred_at: "2026-11-26T01:30:00+00:00", materiality: high, entity_slugs: [bok, south-korea, samsung-electronics],
+     description: "Bank of Korea raises base rate by 25 bps to 3.25%", match_terms: [[bank of korea, rate], [bok, rate], [monetary policy decision]]}
+  - {key: C-tsmc-dividend-adjustment, occurred_at: "2026-11-25T08:00:00+00:00", materiality: low, entity_slugs: [tsmc],
+     description: "TSMC adjusts cash dividend per share (technical, from share count changes)", match_terms: [[dividend, tsmc]]}
+  - {key: C-drl-esop, occurred_at: "2026-11-25T08:00:00+00:00", materiality: low, entity_slugs: [dr-reddys],
+     description: "Dr Reddy's allots 7,050 ESOP shares (routine)", match_terms: [[allotment, esop]]}

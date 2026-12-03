@@ -1,0 +1,34 @@
+# Scoring profiles (docs/06-scoring.md). A version's weights never change once created
+# (ADR-0009): change them by adding a new version, evaluating it, then activating it.
+- name: default
+  version: 1
+  status: retired
+  notes: "Starting weights from the design doc; momentum is zero until topic statistics exist."
+  weights: {relevance: 0.30, materiality: 0.25, novelty: 0.12, evidence_quality: 0.10,
+            source_credibility: 0.08, urgency: 0.07, momentum: 0.03, confirmation: 0.05}
+  gates: {relevance: 0.10, evidence_quality: 0.01}
+  thresholds: {headline: 0.65, include: 0.40, watching_materiality: 0.70, watching_evidence: 0.50}
+- name: default
+  version: 2
+  status: retired
+  notes: >
+    Calibrated on the first live day (2026-11-29, 393 events): v1 put 288 of 391 gated events above
+    the include threshold, and strong relevance plus evidence outweighed low materiality (a dividend
+    adjustment notice scored 0.73). v2 weights materiality more, gates on materiality, and raises
+    the include and headline thresholds. To be re-checked against the gold set (docs/09).
+  weights: {relevance: 0.25, materiality: 0.35, novelty: 0.08, evidence_quality: 0.10,
+            source_credibility: 0.07, urgency: 0.07, momentum: 0.03, confirmation: 0.05}
+  gates: {relevance: 0.15, evidence_quality: 0.01, materiality: 0.2}
+  thresholds: {headline: 0.70, include: 0.52, watching_materiality: 0.70, watching_evidence: 0.50}
+- name: default
+  version: 3
+  status: active
+  notes: >
+    Tuned on the live development day 2026-11-29 (digest 3, provisional labels: 7 of 15 useful).
+    Same weights as v2; include threshold 0.55. Materiality now adds an attention term from
+    independent-source breadth (scoring.materiality), and broad subjects seed weaker on company
+    news. Replay windows A, B, C (data/eval/gold-nov2026.yaml) are held out for testing.
+  weights: {relevance: 0.25, materiality: 0.35, novelty: 0.08, evidence_quality: 0.10,
+            source_credibility: 0.07, urgency: 0.07, momentum: 0.03, confirmation: 0.05}
+  gates: {relevance: 0.15, evidence_quality: 0.01, materiality: 0.2}
+  thresholds: {headline: 0.70, include: 0.55, watching_materiality: 0.70, watching_evidence: 0.50}

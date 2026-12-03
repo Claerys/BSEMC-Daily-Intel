@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+node_modules/
+.next/
+var/
+# Live watchlists, positions and weights are never committed (club rule).
+data/private/
+.obsidian/workspace*.json
+.DS_Store

@@ -1,0 +1,16 @@
+# SearXNG for BSEMC: local only, JSON API on, limiter off (the only client is our backend).
+use_default_settings: true
+server:
+  secret_key: "bsemc-local-only-not-a-secret"
+  limiter: false
+  image_proxy: false
+search:
+  formats: [html, json]
+# Yahoo honours "site:" queries; Brave, DuckDuckGo and Google rate-limit a busy local instance
+# (learned on FlatJai, 2026-11-18).
+engines:
+  - name: yahoo
+    disabled: false
+  # Brave returned scheme-less redirect links (http:///go/v1/...) for 20 of 26 results (2026-11-29).
+  - name: brave
+    disabled: true

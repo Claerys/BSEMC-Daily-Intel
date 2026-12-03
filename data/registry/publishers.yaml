@@ -1,0 +1,29 @@
+# Outlets by domain. role: primary (cite) | citation (open, cite) | screening (paywalled: discovery
+# only, never linked). tier 1 primary, 2 major financial press/wires, 3 national/trade press,
+# 4 aggregators. Unknown domains default to role unknown, tier 5. Subdomains inherit.
+primary:
+  tier1: [sec.gov, tsmc.com, samsung.com, drreddys.com, bhp.com, exxaro.com, vietnamairlines.com,
+          federalreserve.gov, rbi.org.in, rba.gov.au, bok.or.kr, bcrp.gob.pe, resbank.co.za, sbv.gov.vn,
+          cbc.gov.tw, banxico.org.mx, bcb.gov.br, bi.go.id, bot.or.th, pbc.gov.cn, bcentral.cl, banrep.gov.co, bsp.gov.ph,
+          ishares.com, blackrock.com, jse.co.za, hsx.vn, twse.com.tw, bseindia.com, nseindia.com, asx.com.au,
+          fss.or.kr, fda.gov, treasury.gov, ustr.gov, commerce.gov, bis.doc.gov, stats.gov.cn, inei.gob.pe,
+          gso.gov.vn, statssa.gov.za, imf.org, worldbank.org]
+citation:
+  tier2: [reuters.com, apnews.com, cnbc.com, bbc.com, bbc.co.uk, theguardian.com, aljazeera.com,
+          scmp.com, channelnewsasia.com, mining.com, fiercepharma.com, spglobal.com]
+  tier3: [economictimes.indiatimes.com, indiatimes.com, livemint.com, business-standard.com, moneycontrol.com,
+          thehindubusinessline.com, thehindu.com, financialexpress.com, ndtvprofit.com, moneyweb.co.za,
+          businesslive.co.za, dailymaverick.co.za, news24.com, iol.co.za, engineeringnews.co.za,
+          miningweekly.com, mining-technology.com, focustaiwan.tw, taipeitimes.com, koreaherald.com,
+          koreatimes.co.kr, yna.co.kr, en.yna.co.kr, koreajoongangdaily.joins.com, vnexpress.net,
+          vietnamnews.vn, theinvestor.vn, vir.com.vn, tuoitrenews.vn, vietnamplus.vn, abc.net.au, smh.com.au,
+          theaustralian.com.au, kitco.com, marketscreener.com, argusmedia.com, andina.pe, bnamericas.com,
+          trendforce.com, tomshardware.com, theregister.com, techcrunch.com, rigzone.com, simpleflying.com,
+          aviationweek.com, pharmabiz.com, biospace.com, thestar.com.my, nikkei.com, kedglobal.com,
+          businesskorea.co.kr, digitimes.com]
+  tier4: [finance.yahoo.com, yahoo.com, investing.com, marketbeat.com, zacks.com, fool.com, benzinga.com,
+          tipranks.com, simplywall.st, stockanalysis.com, oilprice.com, msn.com, tradingview.com,
+          gurufocus.com, morningstar.com, nasdaq.com, globenewswire.com, prnewswire.com, businesswire.com]
+screening:
+  tier2: [bloomberg.com, ft.com, wsj.com, asia.nikkei.com, barrons.com, economist.com, afr.com, theinformation.com]
+  tier4: [seekingalpha.com]

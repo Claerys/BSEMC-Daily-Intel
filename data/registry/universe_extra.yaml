@@ -1,0 +1,33 @@
+# Members added by hand. The free holdings file (S&P Emerging BMI via SPDR SPEM) classes South Korea
+# as developed; MSCI EM includes it, so Korea's largest listings are added here. No index weight.
+korea:
+  - {code: "005930", name: "Samsung Electronics"}
+  - {code: "000660", name: "SK hynix"}
+  - {code: "373220", name: "LG Energy Solution"}
+  - {code: "207940", name: "Samsung Biologics"}
+  - {code: "005380", name: "Hyundai Motor"}
+  - {code: "000270", name: "Kia"}
+  - {code: "068270", name: "Celltrion"}
+  - {code: "035420", name: "NAVER"}
+  - {code: "005490", name: "POSCO Holdings"}
+  - {code: "105560", name: "KB Financial Group"}
+  - {code: "055550", name: "Shinhan Financial Group"}
+  - {code: "012330", name: "Hyundai Mobis"}
+  - {code: "051910", name: "LG Chem"}
+  - {code: "006400", name: "Samsung SDI"}
+  - {code: "035720", name: "Kakao"}
+  - {code: "028260", name: "Samsung C&T"}
+  - {code: "032830", name: "Samsung Life Insurance"}
+  - {code: "086790", name: "Hana Financial Group"}
+  - {code: "015760", name: "Korea Electric Power"}
+  - {code: "017670", name: "SK Telecom"}
+  - {code: "034020", name: "Doosan Enerbility"}
+  - {code: "012450", name: "Hanwha Aerospace"}
+  - {code: "009540", name: "HD Korea Shipbuilding & Offshore Engineering"}
+  - {code: "329180", name: "HD Hyundai Heavy Industries"}
+  - {code: "011200", name: "HMM"}
+  - {code: "066570", name: "LG Electronics"}
+  - {code: "003550", name: "LG Corp"}
+  - {code: "096770", name: "SK Innovation"}
+  - {code: "034730", name: "SK Inc"}
+  - {code: "010130", name: "Korea Zinc"}

@@ -1,0 +1,236 @@
+# Knowledge seed. Loaded by `bsemc sync-registry` (idempotent).
+#
+# Exposures marked method: curated_seed are analyst hypotheses written while bootstrapping the
+# project. They are NOT evidenced facts: each needs a human to check it against the company's
+# annual report and add `evidence_url`, then change method to `curated`. Weights are coarse
+# buckets (0.2 low, 0.4 medium, 0.6-0.9 high), not measured shares.
+#
+# Aliases: the longest match wins, so "Samsung Electronics" beats "Samsung" and "Exxaro Tiles"
+# beats "Exxaro". `ctx` lists words of which at least one must appear in the same document for
+# an ambiguous alias to count. `cs: true` makes an alias case-sensitive (tickers, "US").
+
+entities:
+  # ---- Watchlist issuers ----
+  - {slug: ishares-epu, short: "Peru ETF (EPU)", kind: fund, name: "iShares MSCI Peru and Global Exposure ETF", country: US,
+     aliases: ["iShares MSCI Peru", "iShares MSCI All Peru", "MSCI Peru ETF", {a: EPU, cs: true, ctx: [ETF, iShares, Peru, fund]}]}
+  - {slug: vietnam-airlines, short: "Vietnam Airlines", kind: company, name: "Vietnam Airlines JSC", country: VN,
+     aliases: ["Vietnam Airlines", "Vietnam Airline", {a: HVN, cs: true, ctx: [Vietnam, airline, HOSE, Hanoi, aviation]}]}
+  - {slug: exxaro, short: "Exxaro", kind: company, name: "Exxaro Resources Ltd", country: ZA,
+     aliases: ["Exxaro", "Exxaro Resources"]}
+  - {slug: tsmc, short: "TSMC", kind: company, name: "Taiwan Semiconductor Manufacturing Co Ltd", country: TW,
+     aliases: ["TSMC", "Taiwan Semiconductor", "Taiwan Semiconductor Manufacturing", {a: 台積電, lang: zh}, {a: 台积电, lang: zh}, {a: TSM, cs: true, ctx: [NYSE, ADR, shares, stock, chip]}]}
+  - {slug: samsung-electronics, short: "Samsung Electronics", kind: company, name: "Samsung Electronics Co Ltd", country: KR,
+     aliases: ["Samsung Electronics", "Samsung Elec", {a: 삼성전자, lang: ko}]}
+  - {slug: dr-reddys, short: "Dr. Reddy's", kind: company, name: "Dr. Reddy's Laboratories Ltd", country: IN,
+     aliases: ["Dr Reddy's", "Dr Reddys", "Dr Reddy", "Dr. Reddy's Laboratories", {a: RDY, cs: true, ctx: [NYSE, ADR, Reddy, pharma]}]}
+  - {slug: bhp, short: "BHP", kind: company, name: "BHP Group Ltd", country: AU,
+     aliases: [{a: BHP, cs: true}, "BHP Group", "BHP Billiton"]}
+  - {slug: ishares-eem, short: "EM ETF (EEM)", kind: fund, name: "iShares MSCI Emerging Markets ETF", country: US,
+     aliases: ["iShares MSCI Emerging Markets", {a: EEM, cs: true, ctx: [ETF, iShares, emerging]}]}
+
+  # ---- Names that collide with watchlist aliases (kept so the matcher can tell them apart) ----
+  - {slug: harvey-norman, kind: company, name: "Harvey Norman Holdings Ltd", country: AU, aliases: ["Harvey Norman"]}
+  - {slug: exxaro-tiles, kind: company, name: "Exxaro Tiles Ltd", country: IN, aliases: ["Exxaro Tiles"]}
+  - {slug: samsung-group, kind: group, name: "Samsung Group", country: KR, aliases: ["Samsung", "Samsung Group", {a: 삼성, lang: ko}]}
+  - {slug: samsung-sdi, kind: company, name: "Samsung SDI", country: KR, aliases: ["Samsung SDI"]}
+  - {slug: samsung-biologics, kind: company, name: "Samsung Biologics", country: KR, aliases: ["Samsung Biologics"]}
+  - {slug: samsung-c-and-t, kind: company, name: "Samsung C&T", country: KR, aliases: ["Samsung C&T"]}
+  - {slug: samsung-heavy, kind: company, name: "Samsung Heavy Industries", country: KR, aliases: ["Samsung Heavy"]}
+  - {slug: samsung-life, kind: company, name: "Samsung Life Insurance", country: KR, aliases: ["Samsung Life"]}
+
+  # ---- Related companies ----
+  - {slug: apple, kind: company, name: "Apple Inc", country: US, aliases: [{a: Apple, cs: true}]}
+  - {slug: nvidia, kind: company, name: "Nvidia Corp", country: US, aliases: ["Nvidia"]}
+  - {slug: intel, kind: company, name: "Intel Corp", country: US, aliases: [{a: Intel, cs: true}]}
+  - {slug: sk-hynix, kind: company, name: "SK Hynix Inc", country: KR, aliases: ["SK Hynix", "SK hynix", "Hynix"]}
+  - {slug: micron, kind: company, name: "Micron Technology Inc", country: US, aliases: ["Micron"]}
+  - {slug: rio-tinto, kind: company, name: "Rio Tinto", country: AU, aliases: ["Rio Tinto"]}
+  - {slug: vale, kind: company, name: "Vale SA", country: BR, aliases: [{a: Vale, cs: true, ctx: [iron, ore, mining, Brazil, miner, nickel]}]}
+  - {slug: fortescue, kind: company, name: "Fortescue Ltd", country: AU, aliases: ["Fortescue"]}
+  - {slug: southern-copper, kind: company, name: "Southern Copper Corp", country: US, aliases: ["Southern Copper"]}
+  - {slug: credicorp, kind: company, name: "Credicorp Ltd", country: PE, aliases: ["Credicorp", "BCP Peru"]}
+  - {slug: buenaventura, kind: company, name: "Compania de Minas Buenaventura", country: PE, aliases: ["Buenaventura"]}
+  - {slug: eskom, kind: company, name: "Eskom", country: ZA, aliases: ["Eskom"]}
+  - {slug: transnet, kind: company, name: "Transnet", country: ZA, aliases: ["Transnet"]}
+  - {slug: kumba, kind: company, name: "Kumba Iron Ore", country: ZA, aliases: ["Kumba", "Kumba Iron Ore", "Sishen"]}
+  - {slug: vietjet, kind: company, name: "Vietjet Aviation", country: VN, aliases: ["Vietjet", "VietJet", "Vietjet Air"]}
+  - {slug: sun-pharma, kind: company, name: "Sun Pharmaceutical Industries", country: IN, aliases: ["Sun Pharma"]}
+  - {slug: cipla, kind: company, name: "Cipla Ltd", country: IN, aliases: ["Cipla"]}
+
+  # ---- Countries ----
+  - {slug: peru, kind: country, name: Peru, country: PE, aliases: ["Peru", "Peruvian", "Perú", "Lima"]}
+  - {slug: vietnam, kind: country, name: Vietnam, country: VN, aliases: ["Vietnam", "Viet Nam", "Vietnamese", "Hanoi"]}
+  - {slug: south-africa, kind: country, name: "South Africa", country: ZA, aliases: ["South Africa", "South African", "Pretoria", "Johannesburg"]}
+  - {slug: taiwan, kind: country, name: Taiwan, country: TW, aliases: ["Taiwan", "Taiwanese", "Taipei"]}
+  - {slug: south-korea, kind: country, name: "South Korea", country: KR, aliases: ["South Korea", "South Korean", "Seoul", {a: Korea, cs: true}, {a: Korean, cs: true}]}
+  - {slug: india, kind: country, name: India, country: IN, aliases: ["India", "Indian", "New Delhi", "Mumbai"]}
+  - {slug: australia, kind: country, name: Australia, country: AU, aliases: ["Australia", "Australian", "Canberra"]}
+  - {slug: china, kind: country, name: China, country: CN, aliases: ["China", "Chinese", "Beijing"]}
+  - {slug: chile, kind: country, name: Chile, country: CL, aliases: ["Chile", "Chilean"]}
+  - {slug: brazil, kind: country, name: Brazil, country: BR, aliases: ["Brazil", "Brazilian", "Brasil"]}
+  - {slug: mexico, kind: country, name: Mexico, country: MX, aliases: ["Mexico", "Mexican"]}
+  - {slug: indonesia, kind: country, name: Indonesia, country: ID, aliases: ["Indonesia", "Indonesian"]}
+  - {slug: thailand, kind: country, name: Thailand, country: TH, aliases: ["Thailand", "Thai baht"]}
+  - {slug: colombia, kind: country, name: Colombia, country: CO, aliases: ["Colombia", "Colombian"]}
+  - {slug: united-states, kind: country, name: "United States", country: US, aliases: ["United States", {a: U.S., cs: true}, {a: US, cs: true}, "Washington", "White House"]}
+
+  # ---- Currencies ----
+  - {slug: pen, kind: currency, name: "Peruvian sol", aliases: ["Peruvian sol", "Peru's sol", {a: PEN, cs: true, ctx: [currency, sol, exchange, dollar]}]}
+  - {slug: vnd, kind: currency, name: "Vietnamese dong", aliases: ["Vietnamese dong", "VND", "đồng"]}
+  - {slug: zar, kind: currency, name: "South African rand", aliases: ["South African rand", "ZAR", {a: rand, ctx: [currency, dollar, rand weakened, rand strengthened, exchange rate, rand firmed, rand slipped]}]}
+  - {slug: twd, kind: currency, name: "Taiwan dollar", aliases: ["Taiwan dollar", "TWD", "New Taiwan dollar"]}
+  - {slug: krw, kind: currency, name: "Korean won", aliases: ["Korean won", "KRW", {a: won, ctx: [currency, dollar, won weakened, won strengthened, exchange rate]}]}
+  - {slug: inr, kind: currency, name: "Indian rupee", aliases: ["Indian rupee", "rupee", "INR"]}
+  - {slug: aud, kind: currency, name: "Australian dollar", aliases: ["Australian dollar", "Aussie dollar", "AUD"]}
+  - {slug: usd, kind: currency, name: "US dollar", aliases: ["US dollar", "U.S. dollar", "greenback", "dollar index"]}
+  - {slug: cny, kind: currency, name: "Chinese yuan", aliases: ["yuan", "renminbi", "CNY"]}
+
+  # ---- Commodities ----
+  - {slug: copper, kind: commodity, name: Copper, aliases: ["copper", "LME copper"]}
+  - {slug: iron-ore, kind: commodity, name: "Iron ore", aliases: ["iron ore"]}
+  - {slug: thermal-coal, kind: commodity, name: "Thermal coal", aliases: ["thermal coal", "steam coal", {a: coal, ctx: [price, export, Richards Bay, Newcastle, mine, Eskom, energy]}]}
+  - {slug: met-coal, kind: commodity, name: "Metallurgical coal", aliases: ["metallurgical coal", "coking coal", "met coal"]}
+  - {slug: crude-oil, kind: commodity, name: "Crude oil", aliases: ["crude oil", "Brent", "oil prices", "OPEC"]}
+  - {slug: jet-fuel, kind: commodity, name: "Jet fuel", aliases: ["jet fuel", "aviation fuel"]}
+  - {slug: gold, kind: commodity, name: Gold, aliases: [{a: gold price, ctx: []}, "gold prices", "bullion"]}
+  - {slug: silver, kind: commodity, name: Silver, aliases: ["silver prices", "silver price"]}
+  - {slug: zinc, kind: commodity, name: Zinc, aliases: ["zinc"]}
+
+  # ---- Industries and themes ----
+  - {slug: semiconductors, kind: industry, name: Semiconductors, aliases: ["semiconductor", "semiconductors", "chipmaker", "chipmakers", "chip maker", "foundry", "chip industry"]}
+  - {slug: memory-chips, kind: industry, name: "Memory chips", aliases: ["memory chip", "memory chips", "DRAM", "NAND", "HBM", "high-bandwidth memory"]}
+  - {slug: ai-infrastructure, kind: theme, name: "AI infrastructure", aliases: ["AI chip", "AI chips", "AI server", "AI servers", "data center", "data centres", "data centers", "AI accelerator"]}
+  - {slug: airlines, kind: industry, name: Airlines, aliases: ["airline", "airlines", "air travel", "passenger traffic"]}
+  - {slug: generic-pharma, kind: industry, name: "Generic pharmaceuticals", aliases: ["generic drug", "generic drugs", "generics", "biosimilar", "biosimilars", "ANDA"]}
+  - {slug: mining, kind: industry, name: Mining, aliases: ["miner", "miners", "mining"]}
+  - {slug: export-controls, kind: theme, name: "Export controls", aliases: ["export control", "export controls", "export restrictions", "Entity List"]}
+  - {slug: tariffs, kind: theme, name: "Tariffs and trade", aliases: ["tariff", "tariffs", "trade war", "trade deal"]}
+  - {slug: sanctions, kind: theme, name: Sanctions, aliases: ["sanction", "sanctions", "OFAC"]}
+
+  # ---- Central banks and regulators ----
+  - {slug: bcrp, kind: regulator, name: "Central Reserve Bank of Peru", country: PE, aliases: ["Central Reserve Bank of Peru", "BCRP", "Peru's central bank", "Peru central bank"]}
+  - {slug: sbv, kind: regulator, name: "State Bank of Vietnam", country: VN, aliases: ["State Bank of Vietnam", "SBV", "Vietnam's central bank"]}
+  - {slug: banxico, kind: regulator, name: "Bank of Mexico", country: MX, aliases: ["Banxico", "Bank of Mexico", "Banco de México", "Banco de Mexico"]}
+  - {slug: bcb, kind: regulator, name: "Central Bank of Brazil", country: BR, aliases: ["Central Bank of Brazil", "Banco Central do Brasil", "Brazil's central bank", "Copom"]}
+  - {slug: bank-indonesia, kind: regulator, name: "Bank Indonesia", country: ID, aliases: ["Bank Indonesia"]}
+  - {slug: bank-of-thailand, kind: regulator, name: "Bank of Thailand", country: TH, aliases: ["Bank of Thailand"]}
+  - {slug: pboc, kind: regulator, name: "People's Bank of China", country: CN, aliases: ["People's Bank of China", "PBOC", "PBoC"]}
+  - {slug: bcentral-chile, kind: regulator, name: "Central Bank of Chile", country: CL, aliases: ["Central Bank of Chile", "Banco Central de Chile", "Chile's central bank"]}
+  - {slug: banrep, kind: regulator, name: "Bank of the Republic (Colombia)", country: CO, aliases: ["Banco de la República", "Banco de la Republica", "Colombia's central bank", "BanRep"]}
+  - {slug: sarb, kind: regulator, name: "South African Reserve Bank", country: ZA, aliases: ["South African Reserve Bank", "SARB", "Reserve Bank governor Lesetja Kganyago", "Kganyago"]}
+  - {slug: cbc-taiwan, kind: regulator, name: "Central Bank of the Republic of China (Taiwan)", country: TW, aliases: ["Taiwan's central bank", "Taiwan central bank", "Central Bank of the Republic of China"]}
+  - {slug: bok, kind: regulator, name: "Bank of Korea", country: KR, aliases: ["Bank of Korea", "BOK"]}
+  - {slug: rbi, kind: regulator, name: "Reserve Bank of India", country: IN, aliases: ["Reserve Bank of India", "RBI"]}
+  - {slug: rba, kind: regulator, name: "Reserve Bank of Australia", country: AU, aliases: ["Reserve Bank of Australia", "RBA"]}
+  - {slug: fed, kind: regulator, name: "Federal Reserve", country: US, aliases: ["Federal Reserve", "the Fed", "FOMC", "Fed Chair", "Fed's"]}
+  - {slug: pboc, kind: regulator, name: "People's Bank of China", country: CN, aliases: ["People's Bank of China", "PBOC", "PBoC"]}
+  - {slug: us-fda, kind: regulator, name: "US Food and Drug Administration", country: US, aliases: [{a: FDA, cs: true}, "Food and Drug Administration", "USFDA"]}
+
+# Securities: (mic, local_code) is the identity (ADR-0010). price_symbol is the free price source symbol.
+securities:
+  - {issuer: ishares-epu, kind: etf, name: "iShares MSCI Peru and Global Exposure ETF", mic: ARCX, code: EPU, currency: USD, price: EPU}
+  - {issuer: vietnam-airlines, kind: equity, name: "Vietnam Airlines", mic: XSTC, code: HVN, currency: VND, price: HVN.VN}
+  - {issuer: exxaro, kind: equity, name: "Exxaro Resources", mic: XJSE, code: EXX, currency: ZAR, price: EXX.JO}
+  - {issuer: tsmc, kind: equity, name: "TSMC", mic: XTAI, code: "2330", currency: TWD, price: 2330.TW}
+  - {issuer: tsmc, kind: adr, name: "TSMC ADR", mic: XNYS, code: TSM, currency: USD, price: TSM, primary: false}
+  - {issuer: samsung-electronics, kind: equity, name: "Samsung Electronics", mic: XKRX, code: "005930", currency: KRW, price: 005930.KS}
+  - {issuer: dr-reddys, kind: equity, name: "Dr. Reddy's Laboratories", mic: XBOM, code: "500124", currency: INR, price: 500124.BO}
+  - {issuer: dr-reddys, kind: equity, name: "Dr. Reddy's Laboratories (NSE)", mic: XNSE, code: DRREDDY, currency: INR, price: DRREDDY.NS, primary: false}
+  - {issuer: dr-reddys, kind: adr, name: "Dr. Reddy's ADR", mic: XNYS, code: RDY, currency: USD, price: RDY, primary: false}
+  - {issuer: bhp, kind: equity, name: "BHP Group", mic: XASX, code: BHP, currency: AUD, price: BHP.AX}
+  - {issuer: bhp, kind: adr, name: "BHP Group ADR", mic: XNYS, code: BHP, currency: USD, price: BHP, primary: false}
+  - {issuer: ishares-eem, kind: etf, name: "iShares MSCI Emerging Markets ETF", mic: ARCX, code: EEM, currency: USD, price: EEM}
+  - {issuer: harvey-norman, kind: equity, name: "Harvey Norman", mic: XASX, code: HVN, currency: AUD, price: HVN.AX}
+
+# Exposures: holder -> target. sens: +1 holder benefits when the target rises/strengthens, -1 hurt, 0 unclear.
+exposures:
+  # central banks set policy for their country
+  - {from: peru, to: bcrp, channel: monetary_policy, w: 1.0}
+  - {from: vietnam, to: sbv, channel: monetary_policy, w: 1.0}
+  - {from: south-africa, to: sarb, channel: monetary_policy, w: 1.0}
+  - {from: taiwan, to: cbc-taiwan, channel: monetary_policy, w: 1.0}
+  - {from: south-korea, to: bok, channel: monetary_policy, w: 1.0}
+  - {from: mexico, to: banxico, channel: monetary_policy, w: 1.0}
+  - {from: brazil, to: bcb, channel: monetary_policy, w: 1.0}
+  - {from: indonesia, to: bank-indonesia, channel: monetary_policy, w: 1.0}
+  - {from: thailand, to: bank-of-thailand, channel: monetary_policy, w: 1.0}
+  - {from: china, to: pboc, channel: monetary_policy, w: 1.0}
+  - {from: chile, to: bcentral-chile, channel: monetary_policy, w: 1.0}
+  - {from: colombia, to: banrep, channel: monetary_policy, w: 1.0}
+  - {from: india, to: rbi, channel: monetary_policy, w: 1.0}
+  - {from: australia, to: rba, channel: monetary_policy, w: 1.0}
+  - {from: united-states, to: fed, channel: monetary_policy, w: 1.0}
+  - {from: china, to: pboc, channel: monetary_policy, w: 1.0}
+  # global links
+  - {from: jet-fuel, to: crude-oil, channel: price_link, w: 0.9, sens: 1}
+  - {from: iron-ore, to: china, channel: demand, w: 0.6, sens: 1}
+  - {from: copper, to: china, channel: demand, w: 0.5, sens: 1}
+  - {from: met-coal, to: china, channel: demand, w: 0.4, sens: 1}
+  - {from: copper, to: chile, channel: supply, w: 0.3}
+  - {from: copper, to: peru, channel: supply, w: 0.3}
+  - {from: memory-chips, to: semiconductors, channel: industry, w: 0.7, sens: 1}
+  - {from: semiconductors, to: ai-infrastructure, channel: demand, w: 0.5, sens: 1}
+  - {from: semiconductors, to: export-controls, channel: regulatory, w: 0.5, sens: -1}
+  - {from: generic-pharma, to: us-fda, channel: regulatory, w: 0.6}
+  # EPU
+  - {from: ishares-epu, to: peru, channel: asset_location, w: 0.9, sens: 1}
+  - {from: ishares-epu, to: pen, channel: currency, w: 0.6, sens: 1}
+  - {from: ishares-epu, to: copper, channel: revenue, w: 0.5, sens: 1, note: "via mining constituents"}
+  - {from: ishares-epu, to: southern-copper, channel: fund_holding, w: 0.2, sens: 1, note: "top holding; weight pending holdings import"}
+  - {from: ishares-epu, to: credicorp, channel: fund_holding, w: 0.2, sens: 1, note: "top holding; weight pending holdings import"}
+  - {from: ishares-epu, to: buenaventura, channel: fund_holding, w: 0.1, sens: 1, note: "holding; weight pending holdings import"}
+  # Vietnam Airlines
+  - {from: vietnam-airlines, to: vietnam, channel: asset_location, w: 0.9}
+  - {from: vietnam-airlines, to: jet-fuel, channel: cost_input, w: 0.6, sens: -1}
+  - {from: vietnam-airlines, to: airlines, channel: industry, w: 0.8}
+  - {from: vietnam-airlines, to: vnd, channel: currency, w: 0.4}
+  - {from: vietnam-airlines, to: vietjet, channel: competitor, w: 0.3}
+  # Exxaro
+  - {from: exxaro, to: south-africa, channel: asset_location, w: 0.9}
+  - {from: exxaro, to: thermal-coal, channel: revenue, w: 0.6, sens: 1}
+  - {from: exxaro, to: iron-ore, channel: revenue, w: 0.3, sens: 1, note: "via its stake in Sishen Iron Ore Company"}
+  - {from: exxaro, to: kumba, channel: ownership, w: 0.3, sens: 1}
+  - {from: exxaro, to: eskom, channel: customer, w: 0.4}
+  - {from: exxaro, to: transnet, channel: logistics, w: 0.3}
+  - {from: exxaro, to: zar, channel: currency, w: 0.4}
+  - {from: exxaro, to: mining, channel: industry, w: 0.6}
+  # TSMC
+  - {from: tsmc, to: taiwan, channel: asset_location, w: 0.8}
+  - {from: tsmc, to: semiconductors, channel: industry, w: 0.9, sens: 1}
+  - {from: tsmc, to: ai-infrastructure, channel: demand, w: 0.6, sens: 1}
+  - {from: tsmc, to: apple, channel: customer, w: 0.3, sens: 1}
+  - {from: tsmc, to: nvidia, channel: customer, w: 0.3, sens: 1}
+  - {from: tsmc, to: intel, channel: competitor, w: 0.2}
+  - {from: tsmc, to: export-controls, channel: regulatory, w: 0.4, sens: -1}
+  - {from: tsmc, to: twd, channel: currency, w: 0.3}
+  - {from: tsmc, to: united-states, channel: asset_location, w: 0.3}
+  # Samsung Electronics
+  - {from: samsung-electronics, to: south-korea, channel: asset_location, w: 0.8}
+  - {from: samsung-electronics, to: memory-chips, channel: revenue, w: 0.7, sens: 1}
+  - {from: samsung-electronics, to: semiconductors, channel: industry, w: 0.7, sens: 1}
+  - {from: samsung-electronics, to: ai-infrastructure, channel: demand, w: 0.4, sens: 1}
+  - {from: samsung-electronics, to: sk-hynix, channel: competitor, w: 0.4}
+  - {from: samsung-electronics, to: micron, channel: competitor, w: 0.3}
+  - {from: samsung-electronics, to: samsung-group, channel: ownership, w: 0.3}
+  - {from: samsung-electronics, to: krw, channel: currency, w: 0.3}
+  - {from: samsung-electronics, to: export-controls, channel: regulatory, w: 0.3, sens: -1}
+  # Dr. Reddy's
+  - {from: dr-reddys, to: india, channel: asset_location, w: 0.6}
+  - {from: dr-reddys, to: united-states, channel: revenue, w: 0.5, sens: 1, note: "US generics market"}
+  - {from: dr-reddys, to: generic-pharma, channel: industry, w: 0.8}
+  - {from: dr-reddys, to: us-fda, channel: regulatory, w: 0.6}
+  - {from: dr-reddys, to: inr, channel: currency, w: 0.3}
+  - {from: dr-reddys, to: usd, channel: currency, w: 0.3, sens: 1}
+  - {from: dr-reddys, to: sun-pharma, channel: competitor, w: 0.2}
+  - {from: dr-reddys, to: cipla, channel: competitor, w: 0.2}
+  # BHP
+  - {from: bhp, to: australia, channel: asset_location, w: 0.6}
+  - {from: bhp, to: iron-ore, channel: revenue, w: 0.7, sens: 1}
+  - {from: bhp, to: copper, channel: revenue, w: 0.6, sens: 1}
+  - {from: bhp, to: met-coal, channel: revenue, w: 0.3, sens: 1}
+  - {from: bhp, to: china, channel: demand, w: 0.6, sens: 1}
+  - {from: bhp, to: chile, channel: asset_location, w: 0.4}
+  - {from: bhp, to: mining, channel: industry, w: 0.7}
+  - {from: bhp, to: rio-tinto, channel: competitor, w: 0.3}
+  - {from: bhp, to: vale, channel: competitor, w: 0.3}
+  - {from: bhp, to: aud, channel: currency, w: 0.3}

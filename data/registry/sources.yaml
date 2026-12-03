@@ -1,0 +1,105 @@
+# Sources (ADR-0011: free only). schedule in minutes. Terms checked 2026-11-29 where noted.
+- slug: gnews-holdings
+  name: "Google News RSS: holdings"
+  kind: news_search
+  fetcher: google_news
+  schedule: 60
+  terms: "Public RSS search feed; we store headline, publisher, time and link only."
+  config:
+    # One query per issuer in any watchlist, built from these terms; editions per issuer country.
+    # Issuers without terms here (tracked from the screener) are searched by name.
+    auto_issuer_queries: true
+    issuer_queries:
+      ishares-epu: ['"iShares MSCI Peru"', 'Peru stocks ETF']
+      vietnam-airlines: ['"Vietnam Airlines"']
+      exxaro: ['Exxaro -Tiles']
+      tsmc: ['TSMC']
+      samsung-electronics: ['"Samsung Electronics"']
+      dr-reddys: ['"Dr Reddy\x27s"']
+      bhp: ['BHP']
+    editions:
+      default: [{hl: en-US, gl: US, ceid: "US:en"}]
+      VN: [{hl: en-US, gl: US, ceid: "US:en"}, {hl: vi, gl: VN, ceid: "VN:vi"}]
+      ZA: [{hl: en-ZA, gl: ZA, ceid: "ZA:en"}]
+      TW: [{hl: en-US, gl: US, ceid: "US:en"}]
+      KR: [{hl: en-US, gl: US, ceid: "US:en"}]
+      IN: [{hl: en-IN, gl: IN, ceid: "IN:en"}]
+      AU: [{hl: en-AU, gl: AU, ceid: "AU:en"}]
+      PE: [{hl: en-US, gl: US, ceid: "US:en"}]
+- slug: gnews-macro
+  name: "Google News RSS: EM macro and themes"
+  kind: news_search
+  fetcher: google_news
+  schedule: 120
+  terms: "Public RSS search feed; headline, publisher, time and link only."
+  config:
+    queries:
+      - {q: 'Peru central bank interest rate', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'Peru economy OR Peruvian sol', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'State Bank of Vietnam OR Vietnam economy', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'South African Reserve Bank OR rand', ed: {hl: en-ZA, gl: ZA, ceid: "ZA:en"}}
+      - {q: 'Taiwan central bank OR Taiwan export orders', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'Bank of Korea OR Korea exports semiconductors', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'RBI monetary policy OR rupee', ed: {hl: en-IN, gl: IN, ceid: "IN:en"}}
+      - {q: 'Reserve Bank of Australia OR iron ore price', ed: {hl: en-AU, gl: AU, ceid: "AU:en"}}
+      - {q: 'copper price', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'thermal coal price OR Richards Bay coal', ed: {hl: en-ZA, gl: ZA, ceid: "ZA:en"}}
+      - {q: 'jet fuel price airlines Asia', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'chip export controls', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'memory chip prices DRAM', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'Federal Reserve rate decision emerging markets', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'China steel demand iron ore', ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'FDA generic drugs India', ed: {hl: en-IN, gl: IN, ceid: "IN:en"}}
+- slug: gnews-central-banks
+  name: "EM central banks (official sites, via Google News)"
+  kind: central_bank
+  fetcher: google_news
+  schedule: 120
+  terms: "Public RSS search feed restricted to each bank's own domain; headline, time and link only."
+  config:
+    # Most EM central banks publish no RSS feed; a site: search returns only their own releases.
+    queries:
+      - {q: 'site:bcrp.gob.pe', entity: bcrp, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'site:resbank.co.za', entity: sarb, doc_type: statement, ed: {hl: en-ZA, gl: ZA, ceid: "ZA:en"}}
+      - {q: 'site:sbv.gov.vn', entity: sbv, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'site:cbc.gov.tw', entity: cbc-taiwan, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'site:banxico.org.mx', entity: banxico, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'site:bcb.gov.br', entity: bcb, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'site:bi.go.id', entity: bank-indonesia, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'site:bot.or.th', entity: bank-of-thailand, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'site:pbc.gov.cn', entity: pboc, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'site:bcentral.cl', entity: bcentral-chile, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+      - {q: 'site:banrep.gov.co', entity: banrep, doc_type: statement, ed: {hl: en-US, gl: US, ceid: "US:en"}}
+- slug: edgar
+  name: "SEC EDGAR filings (ADR issuers)"
+  kind: regulator
+  fetcher: edgar
+  schedule: 30
+  terms: "SEC fair access: declared user agent with contact, max 10 requests/s."
+  config:
+    tickers: {TSM: tsmc, BHP: bhp, RDY: dr-reddys}
+    forms: ["6-K", "20-F", "20-F/A", "6-K/A"]
+- slug: rss-fed
+  name: "Federal Reserve: monetary policy press releases"
+  kind: central_bank
+  fetcher: rss
+  schedule: 60
+  config: {url: "https://www.federalreserve.gov/feeds/press_monetary.xml", entity: fed, doc_type: statement}
+- slug: rss-rbi
+  name: "Reserve Bank of India: press releases"
+  kind: central_bank
+  fetcher: rss
+  schedule: 60
+  config: {url: "https://www.rbi.org.in/pressreleases_rss.xml", entity: rbi, doc_type: statement}
+- slug: rss-rba
+  name: "Reserve Bank of Australia: media releases"
+  kind: central_bank
+  fetcher: rss
+  schedule: 60
+  config: {url: "https://www.rba.gov.au/rss/rss-cb-media-releases.xml", entity: rba, doc_type: statement}
+- slug: rss-bok
+  name: "Bank of Korea: press releases (English)"
+  kind: central_bank
+  fetcher: rss
+  schedule: 120
+  config: {url: "https://www.bok.or.kr/eng/bbs/E0000634/news.rss", entity: bok, doc_type: statement}

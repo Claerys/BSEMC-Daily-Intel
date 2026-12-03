@@ -1,0 +1,22 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: backend } }
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env: { POSTGRES_USER: bsemc, POSTGRES_PASSWORD: bsemc, POSTGRES_DB: bsemc_test }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U bsemc" --health-interval 2s --health-retries 30
+    env:
+      BSEMC_TEST_DATABASE_URL: postgresql+psycopg://bsemc:bsemc@localhost:5432/bsemc_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen
+      - run: uv run ruff check . && uv run ruff format --check .
+      - run: uv run mypy src
+      - run: uv run lint-imports
+      - run: uv run pytest -q

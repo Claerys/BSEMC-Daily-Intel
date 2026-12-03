@@ -1,0 +1,217 @@
+{#- BSEMC briefing email, v4 (2026-11-30, square corners): SaaS-style product email (in the spirit of Linear, Stripe, Vercel).
+    Light canvas, white boxes with hairline borders and modest radius, generous whitespace, crisp sans type,
+    brand green (#1b5b3f) only as the accent. Email-client safe: tables, inline styles, phone-safe at 390px. -#}
+{%- set green = "#1b5b3f" -%}{%- set green_bg = "#eef5f0" -%}{%- set green_line = "#cfe3d5" -%}
+{%- set canvas = "#f5f5f2" -%}{%- set white = "#ffffff" -%}{%- set ink = "#111714" -%}{%- set body = "#3d4741" -%}
+{%- set muted = "#6b746f" -%}{%- set faint = "#9aa29d" -%}{%- set line = "#dcdcd5" -%}{%- set soft = "#ecece6" -%}
+{%- set sans = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" -%}
+{%- set mono = "'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" -%}
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light">
+<title>{{ subject }}</title>
+<style>
+  @media (max-width: 480px) {
+    .pad { padding-left: 20px !important; padding-right: 20px !important; }
+    .h1 { font-size: 23px !important; }
+    .stat { padding: 12px !important; }
+    .stat-v { font-size: 20px !important; }
+    .hide-sm { display: none !important; }
+    .pn { padding-left: 2px !important; padding-right: 2px !important; }
+    .pn-last { padding-right: 20px !important; }
+  }
+</style></head>
+<body style="margin:0;padding:0;background:{{ canvas }};-webkit-text-size-adjust:100%;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">{% if sections %}{{ sections[0].entries[0].what_happened }}{% else %}Quiet period: nothing material for the portfolio.{% endif %}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:{{ canvas }};">
+<tr><td align="center" style="padding:36px 12px 48px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;">
+
+  {#- ───── brand row ───── #}
+  <tr><td style="padding:0 4px 20px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td valign="middle">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+          {% if logo_url %}<td valign="middle" style="padding-right:10px;"><img src="{{ logo_url }}" width="28" height="28" alt="" style="display:block;border-radius:0;"></td>
+          {% else %}<td valign="middle" style="padding-right:10px;"><div style="width:24px;height:24px;border-radius:0;background:{{ green }};"></div></td>{% endif %}
+          <td valign="middle" style="font:700 15px {{ sans }};letter-spacing:.06em;color:{{ ink }};">BSEMC</td>
+          <td valign="middle" style="padding-left:8px;font:14px {{ sans }};color:{{ faint }};">Research</td>
+        </tr></table>
+      </td>
+      <td align="right" valign="middle" style="font:13px {{ sans }};color:{{ muted }};">{{ edition_date }}{% if issue_no %}<span style="color:{{ faint }};"> · #{{ issue_no }}</span>{% endif %}</td>
+    </tr></table>
+  </td></tr>
+
+  {#- ───── hero box ───── #}
+  <tr><td style="background:{{ white }};border:1px solid {{ line }};border-radius:8px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr><td class="pad" style="padding:32px 32px 8px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+          <td><span style="display:inline-block;padding:4px 10px;border-radius:0;background:{{ green_bg }};border:1px solid {{ green_line }};font:600 12px {{ sans }};color:{{ green }};">{{ 'Monthly report' if monthly else cadence|capitalize ~ ' briefing' }}</span></td>
+          {% if preview %}<td style="padding-left:6px;"><span style="display:inline-block;padding:4px 10px;border-radius:0;background:#fff6e5;border:1px solid #f3dfb3;font:600 12px {{ sans }};color:#8a5a00;">Preview</span></td>{% endif %}
+        </tr></table>
+        <h1 class="h1" style="margin:18px 0 8px;font:650 26px/1.3 {{ sans }};letter-spacing:-.02em;color:{{ ink }};">{% if monthly %}{{ edition_date }} for the portfolio{% elif day_kind == 'quiet' %}A quiet day for the portfolio{% else %}{{ counts.selected }} development{{ '' if counts.selected == 1 else 's' }} worth your attention{% endif %}</h1>
+        <div style="font:15px/1.6 {{ sans }};color:{{ body }};">{% if monthly %}The month's most important verified developments for {{ watchlist_name }}, and how the portfolio did against its benchmark.{% elif day_kind == 'quiet' %}Nothing material passed the evidence and relevance checks, so this briefing stays short.{% else %}Grouped into events, checked against their sources and linked to {{ watchlist_name }}.{% endif %}</div>
+        <div style="font:12.5px {{ mono }};color:{{ faint }};margin-top:10px;">{{ window_label }}</div>
+      </td></tr>
+      {#- stat boxes #}
+      <tr><td class="pad" style="padding:22px 32px 32px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+          {% set boxes = [(counts.selected, 'Items'), (counts.events, 'Events reviewed'), (counts.documents, 'Sources read')] if not monthly else [(counts.selected, 'Events'), ((performance.portfolio.month if performance and performance.portfolio.month is not none else none), 'Portfolio, month'), ((performance.benchmark.month if performance and performance.benchmark and performance.benchmark.month is not none else none), (performance.benchmark.code if performance and performance.benchmark else 'Benchmark') ~ ', month')] %}
+          {% for v, k in boxes %}
+          <td width="33%" valign="top" style="padding:{{ '0 5px 0 0' if loop.first else ('0 0 0 5px' if loop.last else '0 5px') }};">
+            <div class="stat" style="border:1px solid {{ line }};border-radius:0;background:#fafaf8;padding:14px 16px;">
+              <div class="stat-v" style="font:650 22px/1 {{ sans }};letter-spacing:-.02em;color:{{ ink }};">{% if v is none %}–{% elif v is float %}{{ '%+.1f'|format(v) }}%{% else %}{{ '{:,}'.format(v) }}{% endif %}</div>
+              <div style="font:12.5px {{ sans }};color:{{ muted }};margin-top:6px;">{{ k }}</div>
+            </div>
+          </td>{% endfor %}
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td style="height:16px;line-height:16px;font-size:1px;">&nbsp;</td></tr>
+
+  {#- ───── portfolio note ───── #}
+  {% if note and note.text %}
+  <tr><td style="background:{{ green_bg }};border:1px solid {{ green_line }};border-radius:0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr><td class="pad" style="padding:20px 28px;">
+        <div style="font:600 12px {{ sans }};color:{{ green }};text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;">For the portfolio</div>
+        <div style="font:15px/1.65 {{ sans }};color:{{ ink }};">{{ note.text }}</div>
+      </td></tr>
+    </table>
+  </td></tr>
+  <tr><td style="height:16px;line-height:16px;font-size:1px;">&nbsp;</td></tr>
+  {% endif %}
+
+  {#- ───── contents box ───── #}
+  {% if sections %}
+  <tr><td style="background:{{ white }};border:1px solid {{ line }};border-radius:8px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr><td class="pad" style="padding:20px 28px 12px;font:600 14px {{ sans }};color:{{ ink }};">In this briefing</td></tr>
+      {% set ns = namespace(n=0) %}
+      {% for section in sections %}{% for it in section.entries %}{% set ns.n = ns.n + 1 %}
+      <tr><td class="pad" style="padding:0 28px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid {{ soft }};"><tr>
+          <td valign="top" width="30" style="padding:11px 0;"><span style="display:inline-block;min-width:20px;padding:2px 0;border-radius:0;background:{{ soft }};font:600 11px {{ mono }};color:{{ muted }};text-align:center;">{{ ns.n }}</span></td>
+          <td valign="top" style="padding:11px 8px 11px 6px;"><a href="#item-{{ ns.n }}" style="font:14px/1.45 {{ sans }};color:{{ ink }};text-decoration:none;">{{ it.what_happened }}</a></td>
+          <td valign="top" align="right" width="80" style="padding:13px 0 11px;font:12px {{ sans }};color:{{ faint }};text-transform:capitalize;">{{ section.key }}</td>
+        </tr></table>
+      </td></tr>
+      {% endfor %}{% endfor %}
+      <tr><td style="height:12px;line-height:12px;font-size:1px;">&nbsp;</td></tr>
+    </table>
+  </td></tr>
+  <tr><td style="height:16px;line-height:16px;font-size:1px;">&nbsp;</td></tr>
+  {% endif %}
+
+  {#- ───── performance: portfolio against the benchmark ───── #}
+  {% macro cell(v, strong=False) -%}
+    {%- if v is none -%}<span style="font:12px {{ mono }};color:{{ faint }};">–</span>
+    {%- else -%}<span style="font:{{ '700' if strong else '500' }} 12px {{ mono }};color:{{ '#17784a' if v >= 0 else '#b4232c' }};">{{ '%+.1f'|format(v) }}%</span>{%- endif -%}
+  {%- endmacro %}
+  {% if performance and performance.holdings %}
+  <tr><td style="background:{{ white }};border:1px solid {{ line }};border-radius:0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr><td class="pad" colspan="5" style="padding:20px 28px 4px;font:600 14px {{ sans }};color:{{ ink }};">Performance{% if performance.as_of %} <span style="font:12px {{ mono }};color:{{ faint }};font-weight:400;">to {{ performance.as_of }}</span>{% endif %}</td></tr>
+      <tr>
+        <td class="pad" style="padding:8px 0 6px 28px;font:600 11px {{ sans }};color:{{ faint }};text-transform:uppercase;letter-spacing:.05em;">&nbsp;</td>
+        {% for h in ['1D', '7D', 'MTD', 'YTD'] %}<td align="right" class="{{ 'pn-last' if loop.last else 'pn' }}{{ ' hide-sm' if h == '7D' else '' }}" style="padding:8px {{ '18px' if loop.last else '3px' }} 6px 4px;white-space:nowrap;font:600 11px {{ sans }};color:{{ faint }};text-transform:uppercase;letter-spacing:.05em;">{{ h }}</td>{% endfor %}
+      </tr>
+      {% set rows = [('Portfolio', performance.portfolio, True)] + ([(performance.benchmark.code ~ ' benchmark', performance.benchmark, False)] if performance.benchmark else []) %}
+      {% for label, r, strong in rows %}
+      <tr style="background:{{ green_bg if strong else '#fafaf8' }};">
+        <td class="pad" style="padding:10px 0 10px 28px;border-top:1px solid {{ green_line if strong else soft }};font:{{ '650' if strong else '500' }} 14px {{ sans }};color:{{ ink }};">{{ label }}</td>
+        {% for k in ['day', 'week', 'month', 'year'] %}<td align="right" class="{{ 'pn-last' if loop.last else 'pn' }}{{ ' hide-sm' if k == 'week' else '' }}" style="padding:10px {{ '18px' if loop.last else '3px' }} 10px 4px;white-space:nowrap;border-top:1px solid {{ green_line if strong else soft }};">{{ cell(r[k], strong) }}</td>{% endfor %}
+      </tr>{% endfor %}
+      {% for hd in performance.holdings %}
+      <tr>
+        <td class="pad" style="padding:9px 0 9px 28px;border-top:1px solid {{ soft }};font:14px {{ sans }};color:{{ body }};">{{ hd.name }}{% if hd.last_day and performance.as_of and hd.last_day < performance.as_of %} <span style="font:11px {{ mono }};color:{{ faint }};">as of {{ hd.last_day[5:] }}</span>{% elif not hd.last_day %} <span style="font:11px {{ sans }};color:{{ faint }};">no price data</span>{% endif %}</td>
+        {% for k in ['day', 'week', 'month', 'year'] %}<td align="right" class="{{ 'pn-last' if loop.last else 'pn' }}{{ ' hide-sm' if k == 'week' else '' }}" style="padding:9px {{ '18px' if loop.last else '3px' }} 9px 4px;white-space:nowrap;border-top:1px solid {{ soft }};">{{ cell(hd[k]) }}</td>{% endfor %}
+      </tr>{% endfor %}
+      <tr><td class="pad" colspan="5" style="padding:10px 28px 18px;font:12px/1.5 {{ sans }};color:{{ faint }};">1D: last session. 7D: the last seven days. MTD and YTD: month and year to date. Portfolio line uses {{ performance.weighting }}; returns are in each listing's own currency, from free price data that may lag or have gaps.</td></tr>
+    </table>
+  </td></tr>
+  <tr><td style="height:16px;line-height:16px;font-size:1px;">&nbsp;</td></tr>
+  {% endif %}
+
+  {#- ───── sections and item boxes ───── #}
+  {% set ns2 = namespace(n=0) %}
+  {% for section in sections %}
+  <tr><td style="padding:18px 4px 12px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td style="font:600 13px {{ sans }};color:{{ ink }};">{{ section.title }}</td>
+      <td align="right" style="font:12.5px {{ sans }};color:{{ faint }};">{{ section.entries|length }} item{{ '' if section.entries|length == 1 else 's' }}</td>
+    </tr></table>
+  </td></tr>
+  {% for it in section.entries %}{% set ns2.n = ns2.n + 1 %}
+  <tr><td style="padding-bottom:12px;">
+  <a name="item-{{ ns2.n }}" id="item-{{ ns2.n }}"></a>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:{{ white }};border:1px solid {{ line }};border-radius:0;">
+    {% if it.headline %}<tr><td style="height:3px;line-height:3px;font-size:1px;background:{{ green }};border-radius:0;">&nbsp;</td></tr>{% endif %}
+    <tr><td class="pad" style="padding:24px 28px 22px;">
+      {#- meta row #}
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td style="padding-right:8px;"><span style="display:inline-block;padding:3px 8px;border-radius:0;background:{{ soft }};font:600 11px {{ mono }};color:{{ muted }};">{{ ns2.n }}</span></td>
+        <td style="padding-right:8px;"><span style="display:inline-block;padding:3px 9px;border-radius:0;background:{{ it.badge_bg }};font:600 12px {{ sans }};color:{{ it.badge_fg }};">{{ it.badge }}</span></td>
+        <td style="font:12.5px {{ sans }};color:{{ muted }};text-transform:capitalize;">{{ it.event_type }}{% if it.headline %}<span style="color:{{ green }};font-weight:600;text-transform:none;"> · Top item</span>{% endif %}</td>
+      </tr></table>
+      <div style="font:600 18px/1.4 {{ sans }};letter-spacing:-.01em;color:{{ ink }};margin-top:14px;">{{ it.what_happened }}</div>
+      {% if it.holders %}<div style="font:13.5px {{ sans }};color:{{ muted }};margin-top:6px;">{{ it.holders|join(' · ') }}</div>{% endif %}
+
+      {% if it.why_it_matters %}
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:18px;"><tr>
+        <td style="background:{{ green_bg }};border:1px solid {{ green_line }};border-radius:0;padding:16px 18px;">
+          <div style="font:600 12.5px {{ sans }};color:{{ green }};">Why it may matter</div>
+          <div style="font:14.5px/1.65 {{ sans }};color:{{ body }};margin-top:6px;">{{ it.why_it_matters }}</div>
+          {% if it.uncertainty %}<div style="font:13px/1.6 {{ sans }};color:{{ muted }};margin-top:10px;padding-top:10px;border-top:1px solid {{ green_line }};"><span style="font-weight:600;color:{{ body }};">Uncertainty:</span> {{ it.uncertainty }}</div>{% endif %}
+        </td></tr></table>
+      {% endif %}
+
+      {% if it.related %}
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:12px;border:1px solid {{ line }};border-radius:0;">
+        <tr><td style="padding:12px 16px 6px;font:600 12.5px {{ sans }};color:{{ ink }};">Related events</td></tr>
+        {% for r in it.related %}<tr><td style="padding:8px 16px;{% if loop.last %}padding-bottom:14px;{% endif %}border-top:1px solid {{ soft }};font:13.5px/1.5 {{ sans }};color:{{ body }};">{{ r.title }}{% for l in r.links %} <a href="{{ l.url }}" style="color:{{ green }};font-weight:600;text-decoration:none;">{{ l.publisher or l.domain }}&nbsp;→</a>{% endfor %}</td></tr>{% endfor %}
+      </table>
+      {% endif %}
+
+      {#- sources: a boxed list, one row per source #}
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:12px;border:1px solid {{ line }};border-radius:0;">
+        <tr><td colspan="2" style="padding:12px 16px 6px;font:600 12.5px {{ sans }};color:{{ ink }};">Sources <span style="font-weight:400;color:{{ faint }};">· {{ it.sources }} independent</span></td></tr>
+        {% for l in it.links %}
+        <tr>
+          <td style="padding:9px 0 9px 16px;{% if loop.last %}padding-bottom:13px;{% endif %}border-top:1px solid {{ soft }};font:13.5px {{ sans }};color:{{ body }};">{{ l.publisher or l.domain }}{% if l.role == 'primary' %} <span style="display:inline-block;margin-left:4px;padding:1px 6px;border-radius:0;background:#eaf5ee;font:600 11px {{ sans }};color:#17784a;">Primary</span>{% endif %}<span style="font:12px {{ mono }};color:{{ faint }};"> · {{ l.published_at[:10] }}</span></td>
+          <td align="right" style="padding:9px 16px 9px 8px;{% if loop.last %}padding-bottom:13px;{% endif %}border-top:1px solid {{ soft }};"><a href="{{ l.url }}" style="display:inline-block;padding:5px 10px;border:1px solid {{ line }};border-radius:0;font:600 12px {{ sans }};color:{{ ink }};text-decoration:none;white-space:nowrap;">Open →</a></td>
+        </tr>{% endfor %}
+      </table>
+    </td></tr>
+  </table>
+  </td></tr>
+  {% endfor %}
+  {% endfor %}
+
+  {% if trimmed %}
+  <tr><td style="padding-top:4px;"><div style="border:1px dashed #d8d8d1;border-radius:0;padding:14px 18px;font:13.5px {{ sans }};color:{{ muted }};">Busy period: {{ trimmed }} further item{{ '' if trimmed == 1 else 's' }} passed the checks but were left out for length.</div></td></tr>
+  {% endif %}
+
+  {#- ───── legend box ───── #}
+  <tr><td style="padding-top:24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:{{ white }};border:1px solid {{ line }};border-radius:0;">
+    <tr><td class="pad" style="padding:20px 28px 6px;font:600 14px {{ sans }};color:{{ ink }};">How to read this briefing</td></tr>
+    {% for bg, fg, label, text in [('#eaf5ee', '#17784a', 'Confirmed', 'Stated by the issuer, exchange, regulator or central bank.'), ('#ebf0fb', '#2a55b8', 'Well-sourced', 'Reported by two or more independent publishers.'), ('#fdf3e1', '#9a5b07', 'Unverified', 'A single source so far.')] %}
+    <tr><td class="pad" style="padding:8px 28px {{ '20px' if loop.last else '0' }};font:13.5px {{ sans }};color:{{ body }};"><span style="display:inline-block;min-width:92px;padding:3px 9px;border-radius:0;background:{{ bg }};font:600 12px {{ sans }};color:{{ fg }};">{{ label }}</span>&nbsp;&nbsp;{{ text }}</td></tr>
+    {% endfor %}
+  </table>
+  </td></tr>
+
+  {#- ───── footer ───── #}
+  <tr><td align="center" style="padding:28px 24px 0;font:12.5px/1.7 {{ sans }};color:{{ faint }};">
+    Facts link to their sources; "Why it may matter" is analysis, not fact.<br>
+    A learning club's research tool, not investment advice. Scoring profile {{ profile }}.<br>
+    <span style="color:{{ muted }};font-weight:600;">BSEMC</span> · Bocconi Students Emerging Markets Club · Milano
+  </td></tr>
+
+</table>
+</td></tr></table>
+</body></html>

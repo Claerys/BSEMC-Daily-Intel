@@ -1,0 +1,530 @@
+# Provisional labels by Claude (2026-11-29). Re-label before tuning (ADR-0009).
+labels:
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmtuOEVZVnJGTmlVN0tKMzFNTUs0bmtmcDdwRnVQV0pVTEhZRDg4YVNjeS10MlBpM0pMNC0wcHljcWdZWWw1QTdtXzVkbl94eTktY1RoTXpUbHVsWFM0UUpmYjliekhuMFYwdWM5Q3FCOExCS3NkT055LUo5N2dVdTJVVQ
+  label: useful
+  note: BHP CFO change
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE53MEU3NHBqUUQ4NC1NLWctWUhvVzRaRHR5Y1VwcnFPY2h5eDZlUUR0cGxXd25QUDNKT1ZCaXpjenM0a1hFekRBWHk3M1I2OXBKV0NjZVlWYV9pZ2ZQdjNRcm5HM01YaTBM0gFuQVVfeXFMTzRwaGlPWVM4S1ppa1pHWGlXc215eE9McUpPbkJ6ZWhuQnVudmNLN1p2YlREY3dIQkFCWXlQUkhRQmF6UGhEeDA3VXl1dGMtMzRFb01HTGsxcWFYWGlQQ3ZGOExKUmNiSDRBZTFJU1E
+  label: useful
+  note: TSMC October sales
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2I3VHRfaEF6T19qN28tZEVhN0piNERjTFpJRVlDMFdTLXJUZTlNdGJXblVLTVpEY0QzUVdvay1IazlCNTBmbGFWQ3NlNkIxRzBZSTIwSEJGUnJKTjl2YkZrUVdLVzB3T1V2WkRhRVAzcmVCVFJ6RjRfUEJveDZnWTlFYTBRZl9sMFlIUGZZaXlibmc
+  label: useful
+  note: TSMC to invest in Anthropic/OpenAI
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QNDNGRHV6Z0ZJVk9Fd2lYNlNOTDZCSGViTEdoZm80X1ZTZU5nQm5rRUFYbjZvV3RYNU4yUXp3V3pKOV9aU1lTRGdvcTk2Zw
+  label: duplicate
+  note: repeat of October revenue
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm
+  label: misinterpreted
+  note: 'text is the data-leak statement but the lead source is the revenue filing: two filings merged into one event'
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QbV9mZXNmYXYzY0ppbGZWWFdZd01ZQklKOHdJTHJjZFhBNy1ScEYwMjRiZ1lzWS01NU9mNjVjeHNGTnhMUDh1aG9ONWZadw
+  label: useful
+  note: board resolutions
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VTUhsVkN4bVhxbjB1ZG40dHVjdXlWLTJNbERJVlg5eDdEZkJ1aE1mZEZ3MXRmNzFsbGZOTUtwaGJ4ZWE5WGdQZFhhR0kxUzIzMDE4MXk2dWZ2cGx4UnltSXdjLUdybHZO
+  label: useful
+  note: BHP copper cathode MoU in China
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNTHRSY1JHaFlVcmZjamJIUDFSQUxyUHVBQlVDMElhbFNuSXpKLUZzVm9yZHR3ck42bGxDTVZQTWRSQVBQWDF6X0FoNjM3WmRsTUowWm5weHpZVlFhLTVFRHpyMkF0RFZUaVpPSW9WX3JnNzN2Q0JqbWtvUktfNUUyakFR
+  label: useful
+  note: Vietnam Airlines and ANA joint venture
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxOdy1lcWtNNi1oUkw4b3V0RUkwWUE2YkRhLWZ2TVEtRWNlT1QteUt1UUtLdVRZSVVxQ1Y3MVFZSXNUWF9uTUxqN2tsUF90THN4c0RWOVhncXl1dW12QmlMTDZXNEY5WkpvakF0djZ5X1p5djkzUE9HOXp2MmlhYkhoQURRT1k1eHNiM3lEZGxmNTBBRGxsY0RLQnFPVUpJdw
+  label: irrelevant
+  note: routine hiring
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxOSE1rY1hwaWo3aVAzbXR1R19iZWh3NW9aR0RhR2NCaW9VNnYtNERab0tSVG1wa3dHczFVN0lwZmt4cGN3a3kxR1V6YVRZa0V6ZVRCc1JjOUFZVzg4cWVUSEhxZ0p3X1c2Nm1iUzNNa0ZoSG04cDIycDYzdXcwNDhKZjVsUUVPLVlEV0luMkwyUm1BM3JyYmFwOC16UWlZZHhYcUNwb0hJZkFrYk1Ua3R4eg
+  label: irrelevant
+  note: community investment, not material
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNjVmV3VZVnZuRXU5M1JWc1dPNVpscEtDeUZseFAyTmRYUTJ0V0JWeHRhaDNWUnZ5c0Y3cVVBcFZFTlZUX0ZyZ1RoSHJsdnQwREhOU0ppNzVCWXlQTkR6cWFrMUp2NFoxX0hhbmhPR0pfdDg2MTF0a0hjd1hfS0pkZjhLTUZ4RDd2dTUzcjRYcVYtSWd6aTQ0WDljVG1OYk44emdnS3JYZEc0a3FsanF1V3REVzRMMW92dG5ieGduQTg0dw
+  label: duplicate
+  note: same ANA partnership story
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlRjQkI1eHcwVFd2bkhpMnNFSHpncE9GOGZSeEhQME1YN2JBLUxFVmcyRGNWaVBsdkpUQXpiU3ItWm5CVGJ6SnRBSFh1cjVJYkJvai0wVXp4c2g0ellEX2FhWDQ4a2VDbFZHVEUxbHlTd3pyNmZDeUhZaGVwRFliX3JnSVpfUm5MaV9fd1B6NFZBZlJWNWctSGF2SllCRmJwQ3dXRnlFMlpHdzhfV3hnbHZlQzZONWJ4NTBTUWd2bTJfMWN3bW1kVWNuUWXSAcwBQVVfeXFMTmoybC0ycVVvUzJzb1gzM1RKcm5HaEc0N1R0R09rZGlBdUFySGlVT0dGVnVhTEg2WUtLZEFnZ1RzSXNxWEF2VldjeXhWekZHMnJmY19TZVFMd1hER2VaeTRHMEhRdF9saEtiaWRoWktOYVgtakJyWXVBckhKdDEyUDFjUVJoOUUxSkgwcnhVejFKQWd0NlpxeUNlWDlrczM0R1A5bTc4eVBaeWRqR3FXSEQtTUc1VzFVbUJBN2RWbHV4N1UxcnY2QlBfZGd3
+  label: useful
+  note: China chip export curbs push
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdWVvbXNzQlJsNXlCQUpJMUk4cVpzLUV3Y2dadXUtMGNsMG5pUnFEdzJEak5oRkpMSjh3b1RpemVPVm1KQ3FuWDNhYnJRQ2RwU3pkaXN2eTU0dlEwRGZWTzR5THpUTTBYa051cXdsdndwOUZGU1NjLTlMaXF3YUpZOFR2VFZEX3FqSXV2aVJLaE9ibjBvaV9LZ2x1NG1vaDJ5OXRqVTgtSDQzeTQxd0FiSXo1aHVSQi00cUd1cVhRV1REU2pkSnlZemRudGhibHJTZndLTVp5REYzSEswU1IyWtIB5wFBVV95cUxNdHcyM3RwLWlmQVZJUmpvVVdRMGxRcEVWYmtQTkMzNDlFTng0VnRJRWRZUEQtc2poMXdLbUhBNWlFakoyZmx6N3BNb1RoQTM2YlNlTGRsNzNrUUJsM2psc0ZadjhiNzFXUkVleFRhTm1seGU5WGpDbUREN1ZpZ1AxNXBBRXFoZWxfVDJCZER2bGZDQUU5MUVaQUpXRFg4Q2hiV2lUY0VFRHdRUDNmN082OTl5T044S1VVY0RfV2RNU05USVk2Y1Uycmo5V1ZXb3RTS1lGMGlTRWlvYWNxVFhHMXFESktsX1E
+  label: irrelevant
+  note: 'onion prices: too distant from the holdings'
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMiigJBVV95cUxQN0V5QTBVT2hGU2RiUXlxTllQZkFsR3NrSDlFbWk4b3dSbWZwTGxYLWI2NG1nSlBzUnJOYnVldnlZZDB5OW5odGl6Z0Z5TXJKRHhxY3VyV2l3M3p0dzVGYmtRa1RLTXdTbDh6d0FzcGhtOXdxZllUNThhQUhGVU5idTJ3emFfaF9GalNFejFPdVdGSTZER3NiSmFlT255R3VKOGJQYkFnSUtJcEVVdlFuVGNTeFFrY0FQYnVRS2RkZlBTSVgyck00Wkxfek5HcnhuN2JMQUFmaVl4NE4zWXk3X1lITVI1SmFQdFpDTGNMZ2h5WDFia2Q0TV9fWWpHckh2T3ZWTFJHTjEzUdIBjwJBVV95cUxNRnlSeGZ4ZlFsQVlIdWhoa3o5cEJDOXQxSDhjT3VWbkpQOXdRTmNrSy05WjdYd29rbE53ZHIxQVZZQ1pnYUF5czRRWFJpSUdaQW9WSnJWZXBnNDFjTEFQY3ViUDEyOWowVVFWWGtRa3JWdDZpbUh6cWRlbERKWnZlTGdhNko4TTkwc3J0SFJodzhzTERkTTJLV2pCSk83a0JDOUFEeWhmMnVjay1QeXRUV29xa3lGZVdHeUliblNTVGVwU3I5UGt3MzN4YnBoRXl4dVNVeFg2azVtM25GTngxYldwcGY4NXU5bEhGNVBoanhiZVlMRWJoc0ZJeDF4Z3djVEVIS0x3Z1VVbWhWRjlZ
+  label: irrelevant
+  note: memory supply view, weak link to TSMC
+  labelled_by: claude-provisional
+- period: replay-A
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUdMdXlfb1NwLU9sRHoxRlJXaDlHMXhjMEJhd0FsSFpmTUYxcFBFV3pXVWhhVTVzTmVUNm5EVU1JWENuV1ZGQV93R0VXTFZHWUE5VDBCRVRBdXJKb3hFQV9CT2lEMVhBQVJVV0NkWDF0aW8xUnFRVVRlNHRTaWdfMm9DNTVZUEJUX0c3ZjBPREZBLUtxNUow
+  label: duplicate
+  note: BHP CFO again
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://sec.gov/Archives/edgar/data/811809/000119312526456620/d62587d6k.htm
+  label: useful
+  note: primary 6-K confirming the CFO change arrived in this window
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmtuOEVZVnJGTmlVN0tKMzFNTUs0bmtmcDdwRnVQV0pVTEhZRDg4YVNjeS10MlBpM0pMNC0wcHljcWdZWWw1QTdtXzVkbl94eTktY1RoTXpUbHVsWFM0UUpmYjliekhuMFYwdWM5Q3FCOExCS3NkT055LUo5N2dVdTJVVQ
+  label: duplicate
+  note: BHP CFO again
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2I3VHRfaEF6T19qN28tZEVhN0piNERjTFpJRVlDMFdTLXJUZTlNdGJXblVLTVpEY0QzUVdvay1IazlCNTBmbGFWQ3NlNkIxRzBZSTIwSEJGUnJKTjl2YkZrUVdLVzB3T1V2WkRhRVAzcmVCVFJ6RjRfUEJveDZnWTlFYTBRZl9sMFlIUGZZaXlibmc
+  label: duplicate
+  note: already in window A
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMie0FVX3lxTE1ncXl5T19wa1ZhM29RUGZkazd0Y1FEelpSSUhsRzZtMXdvZjZGS1FlenpSb1BlQUNob1pISUNjVzd2RWdNYTFZUlJRdWtiWVVFZF9YS3VHMFdhUUJfc2lid3NBVURwdXpUWGt3STQwZTdSaDhPODdMa1FzRQ
+  label: useful
+  note: Samsung in talks to buy Modine
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm
+  label: duplicate
+  note: October revenue already in window A
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxOdy1lcWtNNi1oUkw4b3V0RUkwWUE2YkRhLWZ2TVEtRWNlT1QteUt1UUtLdVRZSVVxQ1Y3MVFZSXNUWF9uTUxqN2tsUF90THN4c0RWOVhncXl1dW12QmlMTDZXNEY5WkpvakF0djZ5X1p5djkzUE9HOXp2MmlhYkhoQURRT1k1eHNiM3lEZGxmNTBBRGxsY0RLQnFPVUpJdw
+  label: irrelevant
+  note: routine hiring
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VTUhsVkN4bVhxbjB1ZG40dHVjdXlWLTJNbERJVlg5eDdEZkJ1aE1mZEZ3MXRmNzFsbGZOTUtwaGJ4ZWE5WGdQZFhhR0kxUzIzMDE4MXk2dWZ2cGx4UnltSXdjLUdybHZO
+  label: duplicate
+  note: already in window A
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE43aUdyWnVHWC1jVmNJb0l0SE9VUUtUX1I4YzlmeDlPS0RIVXFITk9YeFUtQm5nOWM1OWsyc2hhZGhaaDVNWVpxV245Zndjb3hxRXBaa1J2WmV0QVJ6bGtXeXpCcDVFQ3dD
+  label: useful
+  note: TSMC employee data leak
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxOSE1rY1hwaWo3aVAzbXR1R19iZWh3NW9aR0RhR2NCaW9VNnYtNERab0tSVG1wa3dHczFVN0lwZmt4cGN3a3kxR1V6YVRZa0V6ZVRCc1JjOUFZVzg4cWVUSEhxZ0p3X1c2Nm1iUzNNa0ZoSG04cDIycDYzdXcwNDhKZjVsUUVPLVlEV0luMkwyUm1BM3JyYmFwOC16UWlZZHhYcUNwb0hJZkFrYk1Ua3R4eg
+  label: irrelevant
+  note: community investment
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxPWlh2bXBMeDVpM0x5UW1mc3JoNjdNSGxaQUtuY2tfd2Y3V3p1Sk9zcWZlb3owZmlCM3h3cUhwZzJwc29IQXBwdkFtNTBBcWpRb0JnZ2h0dDctZ3NFVk5NUzhLeGpRbmJYb2NlUmJnOE8tenVQYVplSUxfRmY4d2JyWmhDcU9jV0tNTllOUVRXYTh3T1RRbEJZZ3FYbWQ
+  label: irrelevant
+  note: BHP Xplor bootcamp
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaEFyNGowSFExbGFzRjNiSkdPUGRCUnFTdnk2RFlDQjhPRUp3T0dPVkpxeEo2OVlEZm83QnVTQU11MllqU215VnpIZDBVVjVPVW1OOFl5RDdBbnRYTlduZ0lmOTQ0U1VzVkhaUmtwSFppOFlnekVrMFB5RjBKLVlFQ24tZWdwZG1iUTJxVC1TRnpEcWhqYzBGZVNTcHo2SjNqSkNSdXh1MktocGNNTThRdmFJZklSdTlOWjF2VDhkQzFEb09hVktobGJ0VEY1Nk9HRU9wcFl0c0RGb1FOckk0Y1VCZHUtMXotLTlHNHhYeTJsMVlfcWZGV21YNNIBgAJBVV95cUxNWkNVOXhhWkh2V0gzNm42YTJYRWRIUkhiTHJwNEJiZXZta3NTcVhIQll5Y2xrT2ZEWERYTG03Qjhfemx6c2lmeDluTnJEN1Y1QjlLOUFycHY0TERBcjlJQ0N6R1V0WDhBVVk0ak5uSk82bWNKT1VkVXZXdXJqeThRV2JSbWZpRjhaV0psaDE2N0s2MFQ2LWl2LTN3QUZHcTFpVzByOXY1eUJTMWJOVEV6SnY3NG8zRDUzc2h1dUhybkViVVRJRE9oZ25jWlBteHNzSFlhWWVXYkNuN3dTT25pZlh1UGZHRGQ5M210Smd6MG1HQ3NPTy1ITjAtV1Q5cEVU
+  label: useful
+  note: Nvidia memory push with TSMC vs Samsung
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnNRTWYzNERNQUF6ZlQxWDc1TERUdFVaQ0VaWU9LMS12VXE4TW5IdWlOQk9QaXRBOVhuTF9tcGxEeG0waHFoN1loejI2RWJfWWV4Vy0zZW1tRzl5Zi16VHRmbG11U2dtU2xzb3JSRXdzcVpYakx5cjBMQkpOWTNIcDR4Ulc
+  label: duplicate
+  note: BHP CFO a third time
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlRjQkI1eHcwVFd2bkhpMnNFSHpncE9GOGZSeEhQME1YN2JBLUxFVmcyRGNWaVBsdkpUQXpiU3ItWm5CVGJ6SnRBSFh1cjVJYkJvai0wVXp4c2g0ellEX2FhWDQ4a2VDbFZHVEUxbHlTd3pyNmZDeUhZaGVwRFliX3JnSVpfUm5MaV9fd1B6NFZBZlJWNWctSGF2SllCRmJwQ3dXRnlFMlpHdzhfV3hnbHZlQzZONWJ4NTBTUWd2bTJfMWN3bW1kVWNuUWXSAcwBQVVfeXFMTmoybC0ycVVvUzJzb1gzM1RKcm5HaEc0N1R0R09rZGlBdUFySGlVT0dGVnVhTEg2WUtLZEFnZ1RzSXNxWEF2VldjeXhWekZHMnJmY19TZVFMd1hER2VaeTRHMEhRdF9saEtiaWRoWktOYVgtakJyWXVBckhKdDEyUDFjUVJoOUUxSkgwcnhVejFKQWd0NlpxeUNlWDlrczM0R1A5bTc4eVBaeWRqR3FXSEQtTUc1VzFVbUJBN2RWbHV4N1UxcnY2QlBfZGd3
+  label: duplicate
+  note: already in window A
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdWVvbXNzQlJsNXlCQUpJMUk4cVpzLUV3Y2dadXUtMGNsMG5pUnFEdzJEak5oRkpMSjh3b1RpemVPVm1KQ3FuWDNhYnJRQ2RwU3pkaXN2eTU0dlEwRGZWTzR5THpUTTBYa051cXdsdndwOUZGU1NjLTlMaXF3YUpZOFR2VFZEX3FqSXV2aVJLaE9ibjBvaV9LZ2x1NG1vaDJ5OXRqVTgtSDQzeTQxd0FiSXo1aHVSQi00cUd1cVhRV1REU2pkSnlZemRudGhibHJTZndLTVp5REYzSEswU1IyWtIB5wFBVV95cUxNdHcyM3RwLWlmQVZJUmpvVVdRMGxRcEVWYmtQTkMzNDlFTng0VnRJRWRZUEQtc2poMXdLbUhBNWlFakoyZmx6N3BNb1RoQTM2YlNlTGRsNzNrUUJsM2psc0ZadjhiNzFXUkVleFRhTm1seGU5WGpDbUREN1ZpZ1AxNXBBRXFoZWxfVDJCZER2bGZDQUU5MUVaQUpXRFg4Q2hiV2lUY0VFRHdRUDNmN082OTl5T044S1VVY0RfV2RNU05USVk2Y1Uycmo5V1ZXb3RTS1lGMGlTRWlvYWNxVFhHMXFESktsX1E
+  label: irrelevant
+  note: onion prices
+  labelled_by: claude-provisional
+- period: replay-B
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1zVU5rbHVtWFdXUUdXN1BubDI2OEtsNnVXZUU1a2RBakRaZVZzY3BPZUxXT3JndFc5V1V4RFJyTGw4QnBZOFc0MFBON2hMVmZLd0pDTy1ISkg2S0NocUhlaHNIc1pod0ZxMFFINmZLZndDd0IyS0E
+  label: useful
+  note: BofA sees TSMC 2027 capex near $90bn
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0ZLY0Z2cFc2bDk5LTZ0ZWM3dHN6akNPQlBPZnFvcGU1TmE2QU43VGRsX0lsZTJ6cWZ6dy1lYTVKLWp6Ukxici1xTTlGa280SlNJRUJxZ1l2dWJqYnFxZTEzaWV1czQ5VlFyNVQ1VnZIVldNTEZvWjd5WG9rRjNSc0hST3h0QmM
+  label: irrelevant
+  note: foundation grant
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMivgFBVV95cUxQejNVTVJwenVONEZXeDBlV25pcGU1NU53TVpVZFBEMnV6MU9idG5KMDdzZXFGajVUXzF3Y1RHNlA0MWFMTFFJb3U5cXJVU2hrd1dtZFVrVUNnbEtGNkptWlpMbElNSExCQ2ZSenBsWXpPN01ISl81NUg4SU5MUHhIa1VQY0cxLVNKOV9sTGt2Qkswa3BJTElWTG10ZTUwR2VvQVdtYnNpWkMtNGFQdmJsZWJGbmdwNGhybGVLZFpR
+  label: useful
+  note: Nvidia halts SE Asia shipments under export controls
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMinAJBVV95cUxPc1cwTVpzZkMxYVljT041WlJGbXBZZV9ZOEpVYjd6M3lmbnRhZ0pJVlNhaEQ1WmZTZ0Qya3Rxcmo2bFJwcGpuYndPLTl5ZTFsZGZaWVpfRVRxYXVBaW1fSk5KSktkdFlRRjBWR1NvelhnVlZlMDJIVFFLSnlsNVBnREkxV1ZEMUlSTEZ3cTNraDdHai1QOFYxbXdJekVmT1pZeHpmdTkwYzFDbGd2cUR2WFMzQ0RhYnJ4d1M3QkFzYzgtQmExc3FEOFBpdHNFUDZ3VV9kZlBiMERNT3gyXzBsZmpIWnJtWkhDc29uSWJFd1ZLLXF2UklrQ3djbGdiM1VZbzZ2Vjc1cE1QYWh1OF9SR2hmeFVRU0VhbG5Xcw
+  label: useful
+  note: TSMC A14 node ready
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDNXQmZYQ3VSX1plNFl4Y1pPbVR5elFiNUprUGx6aDRTdkxSS3V3d1NETjM0eEtVZFRaeDU4TnNyME1lY0ViYTk2MmVUWWxvOTg5elk4ajRtTDljczR5TGlNT1otaXVWYzJtR3hWaXhBVFRFVnJCRGVJQXRHN0xpVVVGMzF5eGVUYVZjTl9zb0V1RnA5UEZyaEJlUVZzMWRNaWotTHN6Z2ZGa2xEaVh0YmV0N1phQQ
+  label: useful
+  note: Trump at TSMC Arizona
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTFBsUzNzc1RwcDBSY0pwYU5jY1UtQmNGcTJyNzIxQkhkQTBTWE0tckVFcV9qdUZkMC1sZDFLVUVPdy00bm9tZ3d5dEpXZ2phNGdTUlV2ZlN2TnRINUt0VFdLVmRzcWJiXzJsRnVHUDMydTJaejdy
+  label: useful
+  note: competitor generic approval
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1U0eEJCaXMzYlR5T2JZakt3X0tRN1BVaTRDT2Z6VkpJbmpTeTFfYTd6anBMQkdfMzNoNVdXZEVRWHZrVWVTdUJneXNuYTNWU0NyaXR2b0Z3ejNuUjNnenZTXzJ2MlctNDZ3Qnd3ZnBJcDdtR0tDVktlSEw0ejc2blk0VjlKcEN6d1BkakNuS1ZhRjBoR0M5ZENLckdudGZnWG8ya3RnTWRjN3RncGFxaG1PSWZuY0tIZTlZSC1ubm1HRmhJ
+  label: irrelevant
+  note: community coach award
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGhGRUlVZHA1MXVNbkVDQUZjN3U0aDR4NHRYNlR3cG1ValF0OUNQbU5wWjNrMnBMOWFVN195eUVNaVhiNy14b3YtSVdFWHpRYl9ZQTNmOFE2ZUdjaEtDRUNva1UxeHJFSVJfSWhHU2hJUHFrNUNWekRGSzBqbU1kRFVxQk52bDVGRUVEUGEtR0MyMDRGM0dacjdmNDNEMEFDaGNTMTVlU2JfUEVrTGVCYkJkb0otSVpyd2c
+  label: useful
+  note: TSMC Texas plant tax limit
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGhsSEZjQjE0THo5YVcwNWstWTV1QjVXTFhmbkhzZ0lFRXdHNXZ3V1NLbDdqQkJiUUlVc0R6ZXVvRlZ1WFY2T1pXa3VZeFBKWkZ6ZW1ZLWFhb3Zrek9GTmpVMnZwTGRkYzlXemY1WDNUU0NPWUxEc1Jrb3hxb1NsYzY3N3dDNzNJVllEZEZZQlczdHRpSG84d2lPcEQ
+  label: irrelevant
+  note: contractor win
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxON2E2NUZOM3RYUnR1Q3REN0JQbmxTbndNSzZfLWF1U3hLTDVjV1k4X1FsN0NjUm5CNUx4OGtLRXRrZUV5dTQzSWotWW5HQ2dHTEZsT0d3OGxYRUxDS3lMM2pLVkl1WVNhVjB1dVNYVzFJVUE4bkJvTUtFUWZWMkVpSzJ2YkhpREtzYjluM2Jxa1JEWkhrQnlpa1pMX3ZPZzFXZ1VQR3FjekhEbXBOR0xZbTBJaXZkOFFuSk44
+  label: irrelevant
+  note: recruitment scam warning
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLXV6TXZPNHNaNm9MZHpYY0dpOS1GZUFQaHVtSUpMNTFORUZSUldyTkZqY2lmYlJWVzJEV0d5WjhLUHBHUUZtUktTOHFRMVhEZlAwc0FNV3V5cEt0YjltaGowOGwzRlVqZVRnWXNqcGNGaTVPc3hkMlpNVFNfZjd2YXVEamVPMHEzX2FacTJzUWhsUmhJQkFacFhkQnlNQTNDQWlkS183RnlqckRqdWdNWVM4WFFfdG1UeHhmNDR3bjRFMkplQUk1N1RYdFQ4S29YMzJEbENMZXdMbTNZb1ZOZ1pVdjUxR2ZtdDEySg
+  label: irrelevant
+  note: investor stake sale, commentary
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://bok.or.kr/eng/bbs/E0000634/view.do?nttId=11067094
+  label: useful
+  note: BOK economic outlook
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE53c3k3WUYyN09Ka1BzT1FEb3BUMjRKSTVVMk5DY0pUMTBQVDVsMFlmUWtwc0FpS1FzN3RFQ05WU1NLOXZ6Sm41blBJbTg2WVhyNkVUMGplYlBBMGsySkVQQ2ZOMEh1M1dRR3hJNi1FcTNiYll0LUE
+  label: useful
+  note: US tariffs on Korean semiconductors
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNTElkT3JEZkRmMjlTQnZJWHdJUTNTLUdMTFFNY2dWRTNpLWhiZDNoVGZPTDloNjNHc0RCRFE4Ump4bHNkS2FyWjV5N2N5UE16SFdpd1ZjUV9wUk1TbGUwS2lsYmxGMzk5UlAzTGhfc2FHbXFaVzg0TzBuSzhyN3owMm52aVFnNFdlYTRQQmdyaVdsaEhJWmRWbnd3
+  label: useful
+  note: copper at 2026 low
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHdveGxCQTVEbXFYNWpJVm5tZGY0MGF0dWFVeUlWQVoyRmpVbDNsVXhwYnBVbUNJdFhjbmdITklNNDlwYm1UYkEydDRnLVpTcWU2U3ZHUTRDSi1pWmxhTjhHeVVUY1FZb0psVjU2Q2hpdnNpMjlqLUQ1TF9wSV9XX0V1M2tDN3BHMVhFN2dJZFFmckxmUDZQUDN3enozZjRB
+  label: misinterpreted
+  note: says the BOK hiked 'by 3.25%'; it raised the rate by 25 bps to 3.25%
+  labelled_by: claude-provisional
+- period: replay-C
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1BjTWhJZGUtcVFKZTdFbnhaRW8wUXFHYkxkaUNJYWF1V0x2bzJ5dFlJSTBTSTF1YzhrWk16UFFNMUxQLW9PamthbEN3YmtGYnFZcnpfSS1PV2pDZmczdFN5VXNmdGhOZUsxanJaR3cxRTBJTWx2bS05YmkxMXJoTU94RUw4MU4tczZqQ1pB
+  label: useful
+  note: export-control politics around Nvidia
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTFBWc1VZbUNDaGVSdHlzc2g5ZFlreFhTZjBpNFBrZW1TbGRZOThOOG9lc0Zya3NCeEFneUR6eUFPTFJFWnFoMENYckxQcGRLZlRUWVIyc2IzUHdkeHh0T1BuWUdtdnVOV185U0duZ2Y2ZGwwQmZjMk9fMEhR0gGOAUFVX3lxTE9UbFNUcXlUaXFDZ0ZrRXlMMHF1RFdVWi1TVzUzRjNuWFVEcm93RERQdl9lY1R0aklRaTFMT2F5bllvbjItNUduLW5ZN19GbjBRc3ZvRG5KNXRDUHdTM0FHbzk2UUJFRU9UYTFsdkdMLWJ3YXN2M0lvaTVZU1hRa0x6N0pyWDJhb3ZiaDJKTkE
+  label: useful
+  note: Samsung humanoid robot
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTFA3cUlnZ1h4NEZRZW9KX2g4dGR0aXh2NGRCWmR2STZlNkFNaUJrNG5HcTljVEh6d2tNYms5Vk5UT3pDcHVVeVRtc0FKZWdRY2xxZTZKdGVxSkszLXBkdmZsbHNaWWVWVVk3cXJKV19CbEFqZkM4S3c
+  label: duplicate
+  note: same humanoid theme
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzdkZZOHE3bEEtRVhqTHVXMjlZZmdDeGFXclBVMGZ0NlZIODJGTEJ3a19NUkdrNHNyUXBhbGgzUkUyTk1iY3NKZF9vY241T1lWYWNZVnU1cw
+  label: irrelevant
+  note: PM asks firms to hire
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPMXBoUFhVbXNLRGhOc01LQm5OUmFpbFA3d2Nwem95dDg3aUctbHJxeWItVUwxRG8zellwSUdiZkxiNGxHSWtJOGNOZ0ZwU2dsUzJmT3l3Q01OV0MteC1TRnVKb19lVTVjQjhVUDdrYXhIeXhvd3NXZmsyQkxVdVI2eUx2UjdXRmVlWGlVSUpSTEhsNXF0QTF3bg
+  label: useful
+  note: TSMC roadmap
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHlQYTRXbU10aWxDNnFFMGk1ZlNiV0JDMlNqTFBmd2JWTkVwWWtERE50c1lqRzJndThiY1lKT1VGZWVTel93T0doeTNjUVk3bmxkVU11aXhzOF93YXkyTHZ2N1FMVmcxUTdKMjBIY2hkSTh1dzhmRjhSRGdRYVppcHIzMDB4TUVJ
+  label: useful
+  note: Huang testimony on export controls
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDNXQmZYQ3VSX1plNFl4Y1pPbVR5elFiNUprUGx6aDRTdkxSS3V3d1NETjM0eEtVZFRaeDU4TnNyME1lY0ViYTk2MmVUWWxvOTg5elk4ajRtTDljczR5TGlNT1otaXVWYzJtR3hWaXhBVFRFVnJCRGVJQXRHN0xpVVVGMzF5eGVUYVZjTl9zb0V1RnA5UEZyaEJlUVZzMWRNaWotTHN6Z2ZGa2xEaVh0YmV0N1phQQ
+  label: useful
+  note: Trump at TSMC Arizona
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://bok.or.kr/eng/bbs/E0000634/view.do?nttId=11067094
+  label: useful
+  note: BOK outlook (and rate decision in thread)
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMi7AFBVV95cUxNM3RUeFA1RnBnRENEakZFQklvQzhtM0ptbkF0VDE3ZFpneF8yR0VCbTJfYUE1VFdBTjZUcGtsWGRNOFFaN2lwVlhqc0MwMVcxLW1QX00yWEItRkRPQndtbTE5azNySEJSSEx4M3ZwNW1tRGItODN6RExGV3hYY1pvV2phVFN0cmptRzRVZ1dsVmh3V0RwVEI1NEZKbmJJdVVNeGd4ZjhoR2RNWVJkd3JFV0cyVGxXWDBlLXdxMjJGMHNJUWZIdFR1cHRmVThxTW41T1FkcTRTZ3VjSUktOUVmbjNPVkRVSFo2SEM1Q9IB5gFBVV95cUxNMXFxQXc4V0FJTFhkcFpwb1pZNVVNY1Q5dzlrb3FfcXlfUTBlRGk5S0F3NTlhQURhVlY5QXFyVUdDRzdoR2FuS2h0Q3N5Y2RDTE9yal9NcmdtTlQ2UWcyYUZvSl9tandlQm5yVlpyanZQOWxVVDFfSG00V1VzNmN1WnlJQUNKeWstaGl6ZjJDTlk0SGFWUElYY09lMWJtZnR0WHJfNWZFZ0duMzZ2UTVzNWpoaENUWVp1S0c2YkNrUXJWMTJGM3ltQl83eElET2JDSXhYYkpQTEQxa1pfN1JHV21QeWNoUQ
+  label: useful
+  note: MATCH Act export controls
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxQTmJRZ1RrU3lhU1hCa2dCNWEzemNrTHlDN2NVb3Y5b2h4R2lqY1JtOGh0OEx4emdaelBac0VBNFU2eWRRZEx2YjdBaGdCRHk1dDkyWTlLeTl0Vm55d0puSElTaVhxNXY2cURWNmwtQ1N0MnZKTFA2U3hFbEFibUxRTmxZWmJMb00
+  label: useful
+  note: competitor generic launch
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxOVm9VRzhRLU0yNUs5N0xtZXVKYnh2UFRPUTdoOEFRUHZDU2lFNUNSbWZUdURJLXhHQ2hoUzBqSnZiTzFqTnpsOGxSeERxN2lwNFEtMXdQRnBwSUlkSi1nTTdJMHZCU0dKYTZxN3czM3pqYnR0Wm5Ldk5vY0UtYkl2ak84X1BJT2p4N2pfUGlKQ2I5QTU4eF9GNURuZw
+  label: duplicate
+  note: same export-control thread
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062
+  label: irrelevant
+  note: RBI routine directions
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWtvMTFJSThJNDMzdlFBMEJVWXhDNEhvcXlPaXl4dDJtcHp5WlhjU050RHFQaWtsQTZCSEZQbThHUndDZTZ2Z1p2QXY1dHFTdV93QzF3RWxTZlFTem5Jbms4VVhuQkpKQmw1UEs1eW1HVklBQXBPMGtDaXNVbnJDa0dVa0p4Qk1UYnVyU2Q5Q1U5NTBwR1pnRWtaMlRVN0ExbHltS0xLdHB5SWtvSVE4
+  label: useful
+  note: tariffs spare Taiwan chips
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr
+  label: irrelevant
+  note: Huawei chips, weak link
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMitAFBVV95cUxPejdOVlB0cGRlaHZVRWZjc1FFRUdWNkhrZzM1ZWtjaExZWlBwLVBDWVF0ay1nMEVmMk5qcUNtZEVGUUM1ZzQ1ZFNjZDZrVFJrLTZDakttLW5CQ0R1WDZfSTkxX2g3TkhBRGhkVEd4Q18zS2RhS3d4djZ5UjJTUFJDTmVuQVRMNmZEUG9icWp3LVh4ZklBZ2VYa213MFlsVkZXTlNTcUpUZjl6YU5TVkMwNmtQN2w
+  label: useful
+  note: BOK hike (late coverage)
+  labelled_by: claude-provisional
+- period: '2026-11-29'
+  url: https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUlFaHg4LXhXR25fWVF3eUN4WXZleUpkU28xdzUxRmxZSnl3ZTFFNDBUOWxxTXNlSXF4UWRTQjdTR1AycWRmS0FZc1B5R1VLSkowYVk4R2xTaGowTTZiOGJRT0tGOTJFRmtYbFBVVFctcEZSQUxjUU04enJqY01LUlJWUTUxTXFYbW5EY3YwcjJVdEE5bnkxVGNVNzFzLUFGYW1BZ1U1dGZ1T0xsbmhFRHQwWV91M1UzLXcyaGp5c3ZvdWlia19FaWNjeDMxRG8
+  label: useful
+  note: Peru budget for EPU
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://sec.gov/Archives/edgar/data/811809/000119312526456620/d62587d6k.htm
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE53MEU3NHBqUUQ4NC1NLWctWUhvVzRaRHR5Y1VwcnFPY2h5eDZlUUR0cGxXd25QUDNKT1ZCaXpjenM0a1hFekRBWHk3M1I2OXBKV0NjZVlWYV9pZ2ZQdjNRcm5HM01YaTBM0gFuQVVfeXFMTzRwaGlPWVM4S1ppa1pHWGlXc215eE9McUpPbkJ6ZWhuQnVudmNLN1p2YlREY3dIQkFCWXlQUkhRQmF6UGhEeDA3VXl1dGMtMzRFb01HTGsxcWFYWGlQQ3ZGOExKUmNiSDRBZTFJU1E
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QNDNGRHV6Z0ZJVk9Fd2lYNlNOTDZCSGViTEdoZm80X1ZTZU5nQm5rRUFYbjZvV3RYNU4yUXp3V3pKOV9aU1lTRGdvcTk2Zw
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QbV9mZXNmYXYzY0ppbGZWWFdZd01ZQklKOHdJTHJjZFhBNy1ScEYwMjRiZ1lzWS01NU9mNjVjeHNGTnhMUDh1aG9ONWZadw
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VTUhsVkN4bVhxbjB1ZG40dHVjdXlWLTJNbERJVlg5eDdEZkJ1aE1mZEZ3MXRmNzFsbGZOTUtwaGJ4ZWE5WGdQZFhhR0kxUzIzMDE4MXk2dWZ2cGx4UnltSXdjLUdybHZO
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNTHRSY1JHaFlVcmZjamJIUDFSQUxyUHVBQlVDMElhbFNuSXpKLUZzVm9yZHR3ck42bGxDTVZQTWRSQVBQWDF6X0FoNjM3WmRsTUowWm5weHpZVlFhLTVFRHpyMkF0RFZUaVpPSW9WX3JnNzN2Q0JqbWtvUktfNUUyakFR
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxOdy1lcWtNNi1oUkw4b3V0RUkwWUE2YkRhLWZ2TVEtRWNlT1QteUt1UUtLdVRZSVVxQ1Y3MVFZSXNUWF9uTUxqN2tsUF90THN4c0RWOVhncXl1dW12QmlMTDZXNEY5WkpvakF0djZ5X1p5djkzUE9HOXp2MmlhYkhoQURRT1k1eHNiM3lEZGxmNTBBRGxsY0RLQnFPVUpJdw
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1fbHBxZUtNT1piT0FCY3I3WFRLUzZJMXlwQk84VklWNWMzWWRYd2Q3MFFweWZ1d05KS09JQVcxdWtVS2VfdWtibDNHdE43MktJRHFxTXJrYXJmbWpXQTlTeUdfY3YzRUJZQkRBWUlRZmJ2aVZiTkE
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNjVmV3VZVnZuRXU5M1JWc1dPNVpscEtDeUZseFAyTmRYUTJ0V0JWeHRhaDNWUnZ5c0Y3cVVBcFZFTlZUX0ZyZ1RoSHJsdnQwREhOU0ppNzVCWXlQTkR6cWFrMUp2NFoxX0hhbmhPR0pfdDg2MTF0a0hjd1hfS0pkZjhLTUZ4RDd2dTUzcjRYcVYtSWd6aTQ0WDljVG1OYk44emdnS3JYZEc0a3FsanF1V3REVzRMMW92dG5ieGduQTg0dw
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlBhZ2pzUUtsWnRsMWI0QkJjcUZTNlFFWFg0dWFJZXhwdi1iRVBheHNxa1RhSkxqdTFvOVU1VHA3enlPRXgzcDB3YnkzVDVvaE55TjdEQnNDTDVXU0pxLTZvZkJEMEZUZ2VKMXFRM0hNNWhrS2h1LU1wWUxkUjJvVzAwaENFWVU0YV9WRVZtQnBSWk1fcDVQakZZRHlRVFU4R2EtU2FJb1lwTDNwU00xUjFpX0tLdDRi
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxPVEhwRW45anFGVU10aHF2bDYwQkFBRUlsYmFjYV9VMS1lUFM5aU02dXZHLWc2OGhjQjJyVmZUbWNLeUhkRGhFdHQ3MGEtNFRJSmRQNlR5TS1QZHJBT3VQSnlvQVhfUTR2UGlLd0hXSDg0MWFjNzJfQl8tQTF5WlFWOHk1ZTVpaWVfak9hcy1Gd1Zxbk1kaHAtMXp3
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdWVvbXNzQlJsNXlCQUpJMUk4cVpzLUV3Y2dadXUtMGNsMG5pUnFEdzJEak5oRkpMSjh3b1RpemVPVm1KQ3FuWDNhYnJRQ2RwU3pkaXN2eTU0dlEwRGZWTzR5THpUTTBYa051cXdsdndwOUZGU1NjLTlMaXF3YUpZOFR2VFZEX3FqSXV2aVJLaE9ibjBvaV9LZ2x1NG1vaDJ5OXRqVTgtSDQzeTQxd0FiSXo1aHVSQi00cUd1cVhRV1REU2pkSnlZemRudGhibHJTZndLTVp5REYzSEswU1IyWtIB5wFBVV95cUxNdHcyM3RwLWlmQVZJUmpvVVdRMGxRcEVWYmtQTkMzNDlFTng0VnRJRWRZUEQtc2poMXdLbUhBNWlFakoyZmx6N3BNb1RoQTM2YlNlTGRsNzNrUUJsM2psc0ZadjhiNzFXUkVleFRhTm1seGU5WGpDbUREN1ZpZ1AxNXBBRXFoZWxfVDJCZER2bGZDQUU5MUVaQUpXRFg4Q2hiV2lUY0VFRHdRUDNmN082OTl5T044S1VVY0RfV2RNU05USVk2Y1Uycmo5V1ZXb3RTS1lGMGlTRWlvYWNxVFhHMXFESktsX1E
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxQREg1UE91YUZMN3lLcnBaWFFaVW03ZVZHblRJM0cxeGM5WmZCRFlhUjBkOWYzSzlxZlNHWUc5RlA0ZjJkWGFoNjRDSjJ3WWFhX0RCQ1ZDMTdmR2tkbDYzd3pnUmpfcWdZZWhjQWVzcndmZU16eUwyM1p2anBFdnc1OFE5VmVxOXBFSDVSSU44SzBzWWVUSUJyNWlDQldGbzdiaWZv
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMiigJBVV95cUxQN0V5QTBVT2hGU2RiUXlxTllQZkFsR3NrSDlFbWk4b3dSbWZwTGxYLWI2NG1nSlBzUnJOYnVldnlZZDB5OW5odGl6Z0Z5TXJKRHhxY3VyV2l3M3p0dzVGYmtRa1RLTXdTbDh6d0FzcGhtOXdxZllUNThhQUhGVU5idTJ3emFfaF9GalNFejFPdVdGSTZER3NiSmFlT255R3VKOGJQYkFnSUtJcEVVdlFuVGNTeFFrY0FQYnVRS2RkZlBTSVgyck00Wkxfek5HcnhuN2JMQUFmaVl4NE4zWXk3X1lITVI1SmFQdFpDTGNMZ2h5WDFia2Q0TV9fWWpHckh2T3ZWTFJHTjEzUdIBjwJBVV95cUxNRnlSeGZ4ZlFsQVlIdWhoa3o5cEJDOXQxSDhjT3VWbkpQOXdRTmNrSy05WjdYd29rbE53ZHIxQVZZQ1pnYUF5czRRWFJpSUdaQW9WSnJWZXBnNDFjTEFQY3ViUDEyOWowVVFWWGtRa3JWdDZpbUh6cWRlbERKWnZlTGdhNko4TTkwc3J0SFJodzhzTERkTTJLV2pCSk83a0JDOUFEeWhmMnVjay1QeXRUV29xa3lGZVdHeUliblNTVGVwU3I5UGt3MzN4YnBoRXl4dVNVeFg2azVtM25GTngxYldwcGY4NXU5bEhGNVBoanhiZVlMRWJoc0ZJeDF4Z3djVEVIS0x3Z1VVbWhWRjlZ
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-A-v2
+  url: https://news.google.com/rss/articles/CBMitAFBVV95cUxOVERVMHpGRTdJWkp4X1FKTTk2N3VEQjhrRVRJSklGY0poVEM3a3dybHVpcW9yZzZGMmN3YlNYUFRZcnRCVWZ0VWtMakdadUg2NWpLZHhEdVZNd1U5X2t1SExpLUpRZ2FZb3pXbWJleG5qSjhSeWhpZXlFTl8zMUsyMV9kUTlpOUFfSGEzblBwVk5pWjZiQzVjWXh5d2psR3lnSzFiRVJzYUhwQmhmejJ0R3dmX0k
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://sec.gov/Archives/edgar/data/811809/000119312526456620/d62587d6k.htm
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2I3VHRfaEF6T19qN28tZEVhN0piNERjTFpJRVlDMFdTLXJUZTlNdGJXblVLTVpEY0QzUVdvay1IazlCNTBmbGFWQ3NlNkIxRzBZSTIwSEJGUnJKTjl2YkZrUVdLVzB3T1V2WkRhRVAzcmVCVFJ6RjRfUEJveDZnWTlFYTBRZl9sMFlIUGZZaXlibmc
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxOdy1lcWtNNi1oUkw4b3V0RUkwWUE2YkRhLWZ2TVEtRWNlT1QteUt1UUtLdVRZSVVxQ1Y3MVFZSXNUWF9uTUxqN2tsUF90THN4c0RWOVhncXl1dW12QmlMTDZXNEY5WkpvakF0djZ5X1p5djkzUE9HOXp2MmlhYkhoQURRT1k1eHNiM3lEZGxmNTBBRGxsY0RLQnFPVUpJdw
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VTUhsVkN4bVhxbjB1ZG40dHVjdXlWLTJNbERJVlg5eDdEZkJ1aE1mZEZ3MXRmNzFsbGZOTUtwaGJ4ZWE5WGdQZFhhR0kxUzIzMDE4MXk2dWZ2cGx4UnltSXdjLUdybHZO
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://sec.gov/Archives/edgar/data/1046179/000104617926000801/tsm-fsx20261113x6k.htm
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1fbHBxZUtNT1piT0FCY3I3WFRLUzZJMXlwQk84VklWNWMzWWRYd2Q3MFFweWZ1d05KS09JQVcxdWtVS2VfdWtibDNHdE43MktJRHFxTXJrYXJmbWpXQTlTeUdfY3YzRUJZQkRBWUlRZmJ2aVZiTkE
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMihwJBVV95cUxNWTZVUUFQNGRmQU1zTHJISmFCcFdOa3BobloxMzhlZkZ6SURZcnNDNnA0MDJpNEVqOUpfTjQ1WWdKVGxmTzVmc1ExMFUzemVRanlvRHYxY3VDVWNrS3B3U1g1SUtQWkw2UVZZZC12NGdDMDFtVm1TX0haX0tITDc0MzBwdmZRMFRwR0JJVkQ3T0UtQU9ZRktrR1Y3YnVCRTdxYjROdHAxRDg3clhHeFVoeF9pNXRWZ3E0cl8wY24zdGN5QXdMalhGOHFDRVBwNm1pVldUczBTaEQ4T0VkRVhfTldjVWdEaXE1SWlXRnBTUlZURWFQYTNBY25aZG5VeFREZlRKZnJsSdIBjAJBVV95cUxPQjlia2xibEJXOHBFS2hCQUM4LTR5aDdKeFIyUjJ4UnBEeXYxZTZMYnVRbFFmOUhKRVVnVVF1Y3B0T2tOa0I0dmstck8zd1AybFVTaHNiSDcxcE9ONFdGVmRPVll1WmZFd1B2dHVtUzBhOElsaTJodU1ndkp4MEc0R0U3aUhPdXJyRDk2Q0ZQQTRaVXA5aW9BclBCbFpCeFcwZ0FVQ3Z0dTctV0VvTGlxRVBoRmxkZWgxVEdhMnZoSUFfVkdBY0lWRlhWbTQ1UE8yVWZWYm1qTmp1bW9haWdTMlE0YXBtODEzT0NfMF9YNnk2TFpzeEp0cG93WElKd1BWaVlqMWNKc0VuUm1k
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlBhZ2pzUUtsWnRsMWI0QkJjcUZTNlFFWFg0dWFJZXhwdi1iRVBheHNxa1RhSkxqdTFvOVU1VHA3enlPRXgzcDB3YnkzVDVvaE55TjdEQnNDTDVXU0pxLTZvZkJEMEZUZ2VKMXFRM0hNNWhrS2h1LU1wWUxkUjJvVzAwaENFWVU0YV9WRVZtQnBSWk1fcDVQakZZRHlRVFU4R2EtU2FJb1lwTDNwU00xUjFpX0tLdDRi
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaEFyNGowSFExbGFzRjNiSkdPUGRCUnFTdnk2RFlDQjhPRUp3T0dPVkpxeEo2OVlEZm83QnVTQU11MllqU215VnpIZDBVVjVPVW1OOFl5RDdBbnRYTlduZ0lmOTQ0U1VzVkhaUmtwSFppOFlnekVrMFB5RjBKLVlFQ24tZWdwZG1iUTJxVC1TRnpEcWhqYzBGZVNTcHo2SjNqSkNSdXh1MktocGNNTThRdmFJZklSdTlOWjF2VDhkQzFEb09hVktobGJ0VEY1Nk9HRU9wcFl0c0RGb1FOckk0Y1VCZHUtMXotLTlHNHhYeTJsMVlfcWZGV21YNNIBgAJBVV95cUxNWkNVOXhhWkh2V0gzNm42YTJYRWRIUkhiTHJwNEJiZXZta3NTcVhIQll5Y2xrT2ZEWERYTG03Qjhfemx6c2lmeDluTnJEN1Y1QjlLOUFycHY0TERBcjlJQ0N6R1V0WDhBVVk0ak5uSk82bWNKT1VkVXZXdXJqeThRV2JSbWZpRjhaV0psaDE2N0s2MFQ2LWl2LTN3QUZHcTFpVzByOXY1eUJTMWJOVEV6SnY3NG8zRDUzc2h1dUhybkViVVRJRE9oZ25jWlBteHNzSFlhWWVXYkNuN3dTT25pZlh1UGZHRGQ5M210Smd6MG1HQ3NPTy1ITjAtV1Q5cEVU
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdWVvbXNzQlJsNXlCQUpJMUk4cVpzLUV3Y2dadXUtMGNsMG5pUnFEdzJEak5oRkpMSjh3b1RpemVPVm1KQ3FuWDNhYnJRQ2RwU3pkaXN2eTU0dlEwRGZWTzR5THpUTTBYa051cXdsdndwOUZGU1NjLTlMaXF3YUpZOFR2VFZEX3FqSXV2aVJLaE9ibjBvaV9LZ2x1NG1vaDJ5OXRqVTgtSDQzeTQxd0FiSXo1aHVSQi00cUd1cVhRV1REU2pkSnlZemRudGhibHJTZndLTVp5REYzSEswU1IyWtIB5wFBVV95cUxNdHcyM3RwLWlmQVZJUmpvVVdRMGxRcEVWYmtQTkMzNDlFTng0VnRJRWRZUEQtc2poMXdLbUhBNWlFakoyZmx6N3BNb1RoQTM2YlNlTGRsNzNrUUJsM2psc0ZadjhiNzFXUkVleFRhTm1seGU5WGpDbUREN1ZpZ1AxNXBBRXFoZWxfVDJCZER2bGZDQUU5MUVaQUpXRFg4Q2hiV2lUY0VFRHdRUDNmN082OTl5T044S1VVY0RfV2RNU05USVk2Y1Uycmo5V1ZXb3RTS1lGMGlTRWlvYWNxVFhHMXFESktsX1E
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFnOVptNmRjNHNNRnJuNWg2RXFUOGlockk1THR3RnQwNlhfbTZiNnBWWXJERG1ZSURrcm9pcUd2TzlOdmNTZHM3RXRkUElLdkU1THJpX3hSR2dBVE1FUjZfUTdhLWJpTVRSTnRUWDFLdW5hNXMzMkExMXRrVGhucGp3WWhSM3Fk
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzQ5em02amxLcWV0NWRIY0tmZnphQUktLTZ1aFY2YXZLdXlpakNqUFBkdnA2dFM2aEV5YWlfaTdzTVVUSEJMNFRBWnpWel9rVHVJcWlRbWxQejJWU3RQSEU4U3RPSEZWdjFnTURFNzFnU3ZidHhfMVpuQ3ZJanN6SXdDMndkWHYwT2NIZlRtS1E
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1zVU5rbHVtWFdXUUdXN1BubDI2OEtsNnVXZUU1a2RBakRaZVZzY3BPZUxXT3JndFc5V1V4RFJyTGw4QnBZOFc0MFBON2hMVmZLd0pDTy1ISkg2S0NocUhlaHNIc1pod0ZxMFFINmZLZndDd0IyS0E
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-B-v2
+  url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxON1BIeHZ3QW5kZ3ByQUJLeXV1aWlXcVNfUlU3YndMbWxhN3ZxcTg4ZjZjZVVrWWJlZlhnUmNlZGh0THM0b2xWYjFlbmo1S0JKX0lvdWR5SlVFVzR6Y2VwaG1vaHZubHRZcXVORXUwZXdwaGtDX3FBSmlTb0hSUG1jZWdWSGRLcWlNQndHeFJENTBzeXBZV3BMdjdNSjJWenJFLXVScDhwMVp1dEExb19kRy1MZU9WcW9BMGNna21HejFFYnFBT1NTanhjR01VQlVkZEVtMkprd1c4dmR0S0FPSQ
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMivgFBVV95cUxQejNVTVJwenVONEZXeDBlV25pcGU1NU53TVpVZFBEMnV6MU9idG5KMDdzZXFGajVUXzF3Y1RHNlA0MWFMTFFJb3U5cXJVU2hrd1dtZFVrVUNnbEtGNkptWlpMbElNSExCQ2ZSenBsWXpPN01ISl81NUg4SU5MUHhIa1VQY0cxLVNKOV9sTGt2Qkswa3BJTElWTG10ZTUwR2VvQVdtYnNpWkMtNGFQdmJsZWJGbmdwNGhybGVLZFpR
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMinAJBVV95cUxPc1cwTVpzZkMxYVljT041WlJGbXBZZV9ZOEpVYjd6M3lmbnRhZ0pJVlNhaEQ1WmZTZ0Qya3Rxcmo2bFJwcGpuYndPLTl5ZTFsZGZaWVpfRVRxYXVBaW1fSk5KSktkdFlRRjBWR1NvelhnVlZlMDJIVFFLSnlsNVBnREkxV1ZEMUlSTEZ3cTNraDdHai1QOFYxbXdJekVmT1pZeHpmdTkwYzFDbGd2cUR2WFMzQ0RhYnJ4d1M3QkFzYzgtQmExc3FEOFBpdHNFUDZ3VV9kZlBiMERNT3gyXzBsZmpIWnJtWkhDc29uSWJFd1ZLLXF2UklrQ3djbGdiM1VZbzZ2Vjc1cE1QYWh1OF9SR2hmeFVRU0VhbG5Xcw
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDNXQmZYQ3VSX1plNFl4Y1pPbVR5elFiNUprUGx6aDRTdkxSS3V3d1NETjM0eEtVZFRaeDU4TnNyME1lY0ViYTk2MmVUWWxvOTg5elk4ajRtTDljczR5TGlNT1otaXVWYzJtR3hWaXhBVFRFVnJCRGVJQXRHN0xpVVVGMzF5eGVUYVZjTl9zb0V1RnA5UEZyaEJlUVZzMWRNaWotTHN6Z2ZGa2xEaVh0YmV0N1phQQ
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxON2E2NUZOM3RYUnR1Q3REN0JQbmxTbndNSzZfLWF1U3hLTDVjV1k4X1FsN0NjUm5CNUx4OGtLRXRrZUV5dTQzSWotWW5HQ2dHTEZsT0d3OGxYRUxDS3lMM2pLVkl1WVNhVjB1dVNYVzFJVUE4bkJvTUtFUWZWMkVpSzJ2YkhpREtzYjluM2Jxa1JEWkhrQnlpa1pMX3ZPZzFXZ1VQR3FjekhEbXBOR0xZbTBJaXZkOFFuSk44
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMi9wJBVV95cUxPOUU5cEVYSFE5TGZGZVRKRnJmTWREV0N4WkNwazdMbjhmVVNETlhuNWhKZnAzamhLdTY0enE5ajV3T0hlNDRjaGdPTnk1YUczbDkwQ2x2MmxSblQwb1NnOVhoaHFxbktNTlkxV0hmcVRncGU3THpkVi12ZHFWOGJ0b0I3UktJVmZDVUlCMzRUcWxETWlqaFdRVXNZaTJfcjB0NUdjNndWemtaN05DZWgzY1oyNWlVZXVkblQybEcwTEIzaE5rM0NZSlFwZzViQ0lkZFljaVFRWTZhbDhvV25MSE1wUllUbWZYRUU3SnNsLUt3TTNicGxpRnhvODdZclM1UFpfWXR2eUlkbl9tbkt1SkRYdFpTZ3NsTGlIMnpLazhJZ1pRUmQtT3V2ZlA2MUdhQmgxYmhuRUxpV1J6ZkN6bEpURVFaTjg5bnU2MUVScldCaU50SWk0VUZtUTktME5waW96Rm90c04wb3p0cEp1LUdybTVkZGc
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxORGc1OVBNTENnRDdzbGZBaDVxemF1S1k5UC01OE1aUjdwWUtYeVFJbU03M3RXenJtRy1HQW9FdklHSkdhNnhqdUVwYzBtcWZzeXRtY1JPaEhRR2RCd2NhT3RORnNVeUR5U3NXNEtQOEpJZ0E2eVdLSl9MMk1PVXJGQ085M0p1RWxhSWNvSERFZGpfRFp0dEo4Nw
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLXV6TXZPNHNaNm9MZHpYY0dpOS1GZUFQaHVtSUpMNTFORUZSUldyTkZqY2lmYlJWVzJEV0d5WjhLUHBHUUZtUktTOHFRMVhEZlAwc0FNV3V5cEt0YjltaGowOGwzRlVqZVRnWXNqcGNGaTVPc3hkMlpNVFNfZjd2YXVEamVPMHEzX2FacTJzUWhsUmhJQkFacFhkQnlNQTNDQWlkS183RnlqckRqdWdNWVM4WFFfdG1UeHhmNDR3bjRFMkplQUk1N1RYdFQ4S29YMzJEbENMZXdMbTNZb1ZOZ1pVdjUxR2ZtdDEySg
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1ydmFLbTU4NFJVZnRVak5OVXdMZVVuQXk1eEZZVmFRZE9Gbkp1VjhJNTk1bU5vTHNBcXcxUUZiNFhSQTNGMVVVRXRaelEtNWZTTktWX205eTNFMHBsSTZzVlJFV3VEVUhMbGJhdUtBaEFPVmg3d2c
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://bok.or.kr/eng/bbs/E0000634/view.do?nttId=11067094
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE53c3k3WUYyN09Ka1BzT1FEb3BUMjRKSTVVMk5DY0pUMTBQVDVsMFlmUWtwc0FpS1FzN3RFQ05WU1NLOXZ6Sm41blBJbTg2WVhyNkVUMGplYlBBMGsySkVQQ2ZOMEh1M1dRR3hJNi1FcTNiYll0LUE
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNTElkT3JEZkRmMjlTQnZJWHdJUTNTLUdMTFFNY2dWRTNpLWhiZDNoVGZPTDloNjNHc0RCRFE4Ump4bHNkS2FyWjV5N2N5UE16SFdpd1ZjUV9wUk1TbGUwS2lsYmxGMzk5UlAzTGhfc2FHbXFaVzg0TzBuSzhyN3owMm52aVFnNFdlYTRQQmdyaVdsaEhJWmRWbnd3
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxPMm9VWmtIQVM3M0RHUEd4aXptVmNTV3ZQNjA2c2hnMTJ0UGNMMXpRa3pZR1I5R3VFa00yTVZHR3I1LUg3WTItSTZkRnFnS1pqUlQxQUFsNWV1ZEp1U1BTQVFmV0Vjb3VtMHlDMFdnWHA1WGJHQ1o4dy1sc3FTeVJ3cUVTczNGMFhpbC1DN3VBY3RFLWhKUmJhZzl6QlhycDkyWUxacQ
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzY2NTFKOEVKVXlxNFlQU0ZwWVdwYnhaNGxQTUFiU2pKLXZrYkc4QkMzR3MwQnR4a2pfbVFvZ0VmVUx0dWQ5MHZrWF9xTGh3VW4tdVVkY1ZPaVFHaGhfM3JlZ1dZT1g3SjhkZUhFZUdoTENMVDFmOWFKYzBrR1E3ODBRTlkwR2FOX3RtV2hKRjVZWGV6Y1dwbE14NWN0THJVcFUzbzJiQUxRSnBCYjFCOFh1SXNFVjNSaHMxX1hIUGFUY3NsTWhnUEdVRGZsdWpiMmF4TW1tbWVNa3U5N1pB0gHkAUFVX3lxTE03bVl4M2llNW5udE9Pa210NFRrN1RUelcyclVzS3RyTkZIVk15Q2ZPcmlKOElOd2ZvUFQwZFNDeTV6MWV2am5sdjExZnk0cXp1QUlSa3NKM2FtcEpkeF9vUW5tWkM4bjJkOUVSUzJkS2Q3QnF3SG9nenVPb2RZdkFadHJJUGVzTXBpdzVJVE9rTlhUZTNnNFk3NWJJa210UUZ3LS10OWhhMlVYcVR5Wm1Pbm1UbTVXQWJOUzRyQXlReVhaT09BUFBZZUlEcGw3dUxnREd0MFFKNkZ1bjlnMFhCUTlzZA
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1R5Tm5OLXZqMWFfZXF0aS1QbHdrRThCalFxektGNWk3RHcwd3dWdE53MHlFM1ppeWxJMWxoTzhVY3FHZG1nSVpjRTZIQTEtck1zS095Y3dNVXdCNUNrcE9NSW03RkJiSnM3OVVKVVlKUU9OMkxEelpxXzZCY19URDZ0UUwtUQ
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-C-v2
+  url: https://news.google.com/rss/articles/CBMitgFBVV95cUxNTG9qeXRxOEI1UjZnZXBscWNZRFpKTmliNElHWmI1dDA3X3lWcDNHbHJ3ZzI2eWFqYXc5WkF5S01YRU1mMm1ZSkhWaU9fWmxKbWxiY3JEZnNGWTYwa25rTVBpSzktWFRCcVlwYXE2aHBVdHBWaHZrc1ZDOW9oRURsS182LVg0bTVDMDJmeE0xUVd5UmRUZGI2VFllWEhQQ0tPRE1GR0k2M1FUd3EzeDB3bHZaakJFZw
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTFBWc1VZbUNDaGVSdHlzc2g5ZFlreFhTZjBpNFBrZW1TbGRZOThOOG9lc0Zya3NCeEFneUR6eUFPTFJFWnFoMENYckxQcGRLZlRUWVIyc2IzUHdkeHh0T1BuWUdtdnVOV185U0duZ2Y2ZGwwQmZjMk9fMEhR0gGOAUFVX3lxTE9UbFNUcXlUaXFDZ0ZrRXlMMHF1RFdVWi1TVzUzRjNuWFVEcm93RERQdl9lY1R0aklRaTFMT2F5bllvbjItNUduLW5ZN19GbjBRc3ZvRG5KNXRDUHdTM0FHbzk2UUJFRU9UYTFsdkdMLWJ3YXN2M0lvaTVZU1hRa0x6N0pyWDJhb3ZiaDJKTkE
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMivgFBVV95cUxQejNVTVJwenVONEZXeDBlV25pcGU1NU53TVpVZFBEMnV6MU9idG5KMDdzZXFGajVUXzF3Y1RHNlA0MWFMTFFJb3U5cXJVU2hrd1dtZFVrVUNnbEtGNkptWlpMbElNSExCQ2ZSenBsWXpPN01ISl81NUg4SU5MUHhIa1VQY0cxLVNKOV9sTGt2Qkswa3BJTElWTG10ZTUwR2VvQVdtYnNpWkMtNGFQdmJsZWJGbmdwNGhybGVLZFpR
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMinAJBVV95cUxPc1cwTVpzZkMxYVljT041WlJGbXBZZV9ZOEpVYjd6M3lmbnRhZ0pJVlNhaEQ1WmZTZ0Qya3Rxcmo2bFJwcGpuYndPLTl5ZTFsZGZaWVpfRVRxYXVBaW1fSk5KSktkdFlRRjBWR1NvelhnVlZlMDJIVFFLSnlsNVBnREkxV1ZEMUlSTEZ3cTNraDdHai1QOFYxbXdJekVmT1pZeHpmdTkwYzFDbGd2cUR2WFMzQ0RhYnJ4d1M3QkFzYzgtQmExc3FEOFBpdHNFUDZ3VV9kZlBiMERNT3gyXzBsZmpIWnJtWkhDc29uSWJFd1ZLLXF2UklrQ3djbGdiM1VZbzZ2Vjc1cE1QYWh1OF9SR2hmeFVRU0VhbG5Xcw
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTFA3cUlnZ1h4NEZRZW9KX2g4dGR0aXh2NGRCWmR2STZlNkFNaUJrNG5HcTljVEh6d2tNYms5Vk5UT3pDcHVVeVRtc0FKZWdRY2xxZTZKdGVxSkszLXBkdmZsbHNaWWVWVVk3cXJKV19CbEFqZkM4S3c
+  label: duplicate
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDNXQmZYQ3VSX1plNFl4Y1pPbVR5elFiNUprUGx6aDRTdkxSS3V3d1NETjM0eEtVZFRaeDU4TnNyME1lY0ViYTk2MmVUWWxvOTg5elk4ajRtTDljczR5TGlNT1otaXVWYzJtR3hWaXhBVFRFVnJCRGVJQXRHN0xpVVVGMzF5eGVUYVZjTl9zb0V1RnA5UEZyaEJlUVZzMWRNaWotTHN6Z2ZGa2xEaVh0YmV0N1phQQ
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzdkZZOHE3bEEtRVhqTHVXMjlZZmdDeGFXclBVMGZ0NlZIODJGTEJ3a19NUkdrNHNyUXBhbGgzUkUyTk1iY3NKZF9vY241T1lWYWNZVnU1cw
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGhGRUlVZHA1MXVNbkVDQUZjN3U0aDR4NHRYNlR3cG1ValF0OUNQbU5wWjNrMnBMOWFVN195eUVNaVhiNy14b3YtSVdFWHpRYl9ZQTNmOFE2ZUdjaEtDRUNva1UxeHJFSVJfSWhHU2hJUHFrNUNWekRGSzBqbU1kRFVxQk52bDVGRUVEUGEtR0MyMDRGM0dacjdmNDNEMEFDaGNTMTVlU2JfUEVrTGVCYkJkb0otSVpyd2c
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxON2E2NUZOM3RYUnR1Q3REN0JQbmxTbndNSzZfLWF1U3hLTDVjV1k4X1FsN0NjUm5CNUx4OGtLRXRrZUV5dTQzSWotWW5HQ2dHTEZsT0d3OGxYRUxDS3lMM2pLVkl1WVNhVjB1dVNYVzFJVUE4bkJvTUtFUWZWMkVpSzJ2YkhpREtzYjluM2Jxa1JEWkhrQnlpa1pMX3ZPZzFXZ1VQR3FjekhEbXBOR0xZbTBJaXZkOFFuSk44
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMi7AFBVV95cUxNM3RUeFA1RnBnRENEakZFQklvQzhtM0ptbkF0VDE3ZFpneF8yR0VCbTJfYUE1VFdBTjZUcGtsWGRNOFFaN2lwVlhqc0MwMVcxLW1QX00yWEItRkRPQndtbTE5azNySEJSSEx4M3ZwNW1tRGItODN6RExGV3hYY1pvV2phVFN0cmptRzRVZ1dsVmh3V0RwVEI1NEZKbmJJdVVNeGd4ZjhoR2RNWVJkd3JFV0cyVGxXWDBlLXdxMjJGMHNJUWZIdFR1cHRmVThxTW41T1FkcTRTZ3VjSUktOUVmbjNPVkRVSFo2SEM1Q9IB5gFBVV95cUxNMXFxQXc4V0FJTFhkcFpwb1pZNVVNY1Q5dzlrb3FfcXlfUTBlRGk5S0F3NTlhQURhVlY5QXFyVUdDRzdoR2FuS2h0Q3N5Y2RDTE9yal9NcmdtTlQ2UWcyYUZvSl9tandlQm5yVlpyanZQOWxVVDFfSG00V1VzNmN1WnlJQUNKeWstaGl6ZjJDTlk0SGFWUElYY09lMWJtZnR0WHJfNWZFZ0duMzZ2UTVzNWpoaENUWVp1S0c2YkNrUXJWMTJGM3ltQl83eElET2JDSXhYYkpQTEQxa1pfN1JHV21QeWNoUQ
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzY2NTFKOEVKVXlxNFlQU0ZwWVdwYnhaNGxQTUFiU2pKLXZrYkc4QkMzR3MwQnR4a2pfbVFvZ0VmVUx0dWQ5MHZrWF9xTGh3VW4tdVVkY1ZPaVFHaGhfM3JlZ1dZT1g3SjhkZUhFZUdoTENMVDFmOWFKYzBrR1E3ODBRTlkwR2FOX3RtV2hKRjVZWGV6Y1dwbE14NWN0THJVcFUzbzJiQUxRSnBCYjFCOFh1SXNFVjNSaHMxX1hIUGFUY3NsTWhnUEdVRGZsdWpiMmF4TW1tbWVNa3U5N1pB0gHkAUFVX3lxTE03bVl4M2llNW5udE9Pa210NFRrN1RUelcyclVzS3RyTkZIVk15Q2ZPcmlKOElOd2ZvUFQwZFNDeTV6MWV2am5sdjExZnk0cXp1QUlSa3NKM2FtcEpkeF9vUW5tWkM4bjJkOUVSUzJkS2Q3QnF3SG9nenVPb2RZdkFadHJJUGVzTXBpdzVJVE9rTlhUZTNnNFk3NWJJa210UUZ3LS10OWhhMlVYcVR5Wm1Pbm1UbTVXQWJOUzRyQXlReVhaT09BUFBZZUlEcGw3dUxnREd0MFFKNkZ1bjlnMFhCUTlzZA
+  label: useful
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr
+  label: irrelevant
+  labelled_by: claude-provisional
+- period: replay-D-v2
+  url: https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUlFaHg4LXhXR25fWVF3eUN4WXZleUpkU28xdzUxRmxZSnl3ZTFFNDBUOWxxTXNlSXF4UWRTQjdTR1AycWRmS0FZc1B5R1VLSkowYVk4R2xTaGowTTZiOGJRT0tGOTJFRmtYbFBVVFctcEZSQUxjUU04enJqY01LUlJWUTUxTXFYbW5EY3YwcjJVdEE5bnkxVGNVNzFzLUFGYW1BZ1U1dGZ1T0xsbmhFRHQwWV91M1UzLXcyaGp5c3ZvdWlia19FaWNjeDMxRG8
+  label: useful
+  labelled_by: claude-provisional
